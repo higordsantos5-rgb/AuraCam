@@ -1,0 +1,14 @@
+# Teste físico simplificado — somente quando APK experimental auditado existir
+
+## Agora: opcional, nenhum trabalho repetitivo
+Não desinstale nem altere SGCam. Não troque XML, LUT ou versão. Se for fácil, envie um print de informações do aplicativo SGCam (nome de pacote e versão, se aparecem). Não precisa instalar utilitário extra só para isso; o Lab poderá coletar posteriormente com permissão e visibilidade adequadas. Não envie APK ou fotos pessoais a repositórios/CI.
+
+## Rodada 1 — apenas triagem (não aprovação final)
+Instale lado a lado Aura Viabilidade somente após receber APK auditado, hash conferido e instruções. Não desative Play Protect, não faça root. Revise permissões; câmera e microfone apenas para gravação com áudio. Se houver aviso inesperado, pare. Mantenha cópia da baseline.
+1. Coloque um brinquedo colorido ou cubo sobre uma mesa, iluminação estável. Apoie o celular, mantenha mesma distância e enquadramento. Use câmera traseira 1x, 1080p30, Natural. Grave 10 segundos no app nativo, SGCam (sem mudar preset) e candidato. Se SGCam só oferecer outra taxa, registre em vez de mudar baseline; compare separadamente. Repita com luz fraca. Total inicial seis clipes.
+2. No candidato, grave mais 10 s no Dramático Frio e 10 s no Monocromático com a mesma cena. Aplique estilo antes de iniciar; confirme que vídeo salvo, não apenas visor, tem efeito. Grave panorâmica lenta para procurar rastros. Se houver áudio autorizado, bata palmas uma vez para teste A/V; sem áudio, registre a condição.
+3. Repita a rodada curta de vídeo frontal se traseira passou; use objeto sem pessoas se quiser. Não precisa enviar fotos pessoais. Exporte relatório diagnóstico pelo botão do app. Não renomeie manualmente dezenas de arquivos. Envie originais como arquivos quando autorizado, evitando recompressão. Use o CSV de julgamento ou responda em linguagem natural: cor, exposição, ruído colorido, detalhe, fluidez, áudio, preferido, observações.
+4. Se a triagem funcionar, arquiteto aumenta N (3 repetições/cena, contraluz, movimento, stress 10 min) e faz teste cego. Se houver aquecimento excessivo, falha, arquivo corrompido, instabilidade, interrompa a rota. Não forçar teste.
+
+## Rodada 2 — somente candidato de foto auditado
+Em três cenas (objeto colorido; contraluz/janela; interior com textura), use mesma lente, zoom, proporção, luz e posição. Foto nativa B0, SGCam Aura Natural B1, candidato sem LUT B2 e com LUT Natural B3. Primeira triagem uma captura por condição, depois três repetições se valer a pena. Teste frontal e traseira, retrato/noturno após triagem. Para sete estilos compare mesma entrada no renderer antes de fotografar tudo. Fotos de pessoas somente com autorização; não avaliar aparência física. Analista organiza e cega arquivos; operador só escolhe preferido e aponta defeitos. Não alterar a baseline. Critério: perda material em cenário crítico impede adoção. G-FOTO, G-VIDEO, G-MOTION e G-UX independentes.

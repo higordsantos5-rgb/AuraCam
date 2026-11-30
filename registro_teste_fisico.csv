@@ -1,0 +1,13 @@
+id,app,versao,camera,cena,modo,estilo,resolucao_real,fps_real,arquivo,cor_1a5,exposicao_1a5,ruido_1a5,detalhe_1a5,fluidez_1a5,audio,preferencia,status,observacoes
+V01,nativa,,traseira,luz_normal,video,Natural,,,,,,,,,,,NAO_EXECUTADO,
+V02,SGCam,,traseira,luz_normal,video,Natural,,,,,,,,,,,NAO_EXECUTADO,
+V03,candidato,,traseira,luz_normal,video,Natural,,,,,,,,,,,NAO_EXECUTADO,
+V04,nativa,,traseira,baixa_luz,video,Natural,,,,,,,,,,,NAO_EXECUTADO,
+V05,SGCam,,traseira,baixa_luz,video,Natural,,,,,,,,,,,NAO_EXECUTADO,
+V06,candidato,,traseira,baixa_luz,video,Natural,,,,,,,,,,,NAO_EXECUTADO,
+V07,nativa,,frontal,luz_normal,video,Natural,,,,,,,,,,,NAO_EXECUTADO,
+V08,SGCam,,frontal,luz_normal,video,Natural,,,,,,,,,,,NAO_EXECUTADO,
+V09,candidato,,frontal,luz_normal,video,Natural,,,,,,,,,,,NAO_EXECUTADO,
+V10,nativa,,frontal,baixa_luz,video,Natural,,,,,,,,,,,NAO_EXECUTADO,
+V11,SGCam,,frontal,baixa_luz,video,Natural,,,,,,,,,,,NAO_EXECUTADO,
+V12,candidato,,frontal,baixa_luz,video,Natural,,,,,,,,,,,NAO_EXECUTADO,

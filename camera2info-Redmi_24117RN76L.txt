@@ -1,0 +1,1171 @@
+Camera2 Info v.1.07
+Redmi 24117RN76L, Xiaomi, tanzanite
+Android 15 - 5.10.236-android12-9-00020-gf997514b333d-ab13743839
+
+------------ Camera 0------------
+
+Facing: LENS_FACING_BACK
+
+deviceLevel = INFO_SUPPORTED_HARDWARE_LEVEL_3
+
+Available capabilities: [BACKWARD_COMPATIBLE, MANUAL_SENSOR, MANUAL_POST_PROCESSING, READ_SENSOR_SETTINGS, RAW, BURST_CAPTURE, YUV_REPROCESSING, CONSTRAINED_HIGH_SPEED_VIDEO]
+
+Output formats: [RAW_SENSOR, JPEG, PRIVATE, YUV_420_888, YV12, HEIC]
+
+RAW_SENSOR sizes: 
+[4000x3000@(33.333, 33.3)]
+
+JPEG sizes: 
+[4000x2256@(33.333, 33.3), 4000x2252@(33.333, 33.3), 4000x1800@(33.333, 33.3), 3840x2160@(33.333, 33.3), 3264x2448@(50.000, 33.3), 3264x1840@(33.333, 33.3), 3264x1632@(33.333, 33.3), 3264x1504@(33.333, 33.3), 3264x1472@(33.333, 33.3), 3264x1344@(33.333, 33.3), 3000x3000@(33.333, 33.3), 2560x1920@(33.333, 33.3), 2560x1080@(33.333, 33.3), 1920x1440@(33.333, 33.3), 1920x1088@(33.333, 33.3), 1920x1080@(33.333, 33.3), 1600x720@(33.333, 33.3), 1560x720@(33.333, 33.3), 1520x720@(33.333, 33.3), 1440x1088@(33.333, 33.3), 1440x720@(33.333, 33.3), 1280x960@(33.333, 33.3), 1280x720@(33.333, 33.3), 1080x720@(33.333, 33.3), 960x720@(33.333, 33.3), 960x544@(33.333, 33.3), 720x720@(33.333, 33.3), 640x480@(33.333, 33.3), 352x288@(33.333, 33.3), 320x240@(33.333, 33.3), 176x144@(33.333, 33.3), 4000x3000@(66.667, 33.3)]
+
+PRIVATE sizes: 
+[4000x2256@(50.000, 0.0), 4000x2252@(33.333, 0.0), 4000x1800@(50.000, 0.0), 3840x2160@(33.333, 0.0), 3264x2448@(50.000, 0.0), 3264x1840@(33.333, 0.0), 3264x1632@(50.000, 0.0), 3264x1504@(33.333, 0.0), 3264x1472@(33.333, 0.0), 3264x1344@(33.333, 0.0), 3000x3000@(50.000, 0.0), 2912x1472@(33.333, 0.0), 2912x1344@(33.333, 0.0), 2560x1920@(33.333, 0.0), 2560x1440@(33.333, 0.0), 2560x1080@(33.333, 0.0), 2400x1080@(33.333, 0.0), 2304x1728@(33.333, 0.0), 2160x1080@(33.333, 0.0), 1920x1440@(33.333, 0.0), 1920x1088@(33.333, 0.0), 1920x1080@(33.333, 0.0), 1600x1200@(33.333, 0.0), 1600x720@(33.333, 0.0), 1560x720@(33.333, 0.0), 1560x704@(33.333, 0.0), 1520x720@(33.333, 0.0), 1440x1088@(33.333, 0.0), 1440x1080@(33.333, 0.0), 1440x720@(33.333, 0.0), 1280x960@(33.333, 0.0), 1280x720@(33.333, 0.0), 1088x1088@(33.333, 0.0), 1080x1080@(33.333, 0.0), 1080x720@(33.333, 0.0), 960x720@(33.333, 0.0), 960x544@(33.333, 0.0), 800x400@(33.333, 0.0), 720x720@(33.333, 0.0), 720x480@(33.333, 0.0), 640x480@(33.333, 0.0), 640x360@(33.333, 0.0), 352x288@(33.333, 0.0), 320x240@(33.333, 0.0), 192x144@(33.333, 0.0), 192x108@(33.333, 0.0), 176x144@(33.333, 0.0), 160x96@(33.333, 0.0), 4000x3000@(66.667, 0.0)]
+
+YUV_420_888 sizes: 
+[4000x2256@(50.000, 0.0), 4000x2252@(33.333, 0.0), 4000x1800@(50.000, 0.0), 3840x2160@(33.333, 0.0), 3264x2448@(50.000, 0.0), 3264x1840@(33.333, 0.0), 3264x1632@(50.000, 0.0), 3264x1504@(33.333, 0.0), 3264x1472@(33.333, 0.0), 3264x1344@(33.333, 0.0), 3000x3000@(50.000, 0.0), 2912x1472@(33.333, 0.0), 2912x1344@(33.333, 0.0), 2560x1920@(33.333, 0.0), 2560x1440@(33.333, 0.0), 2560x1080@(33.333, 0.0), 2400x1080@(33.333, 0.0), 2304x1728@(33.333, 0.0), 2160x1080@(33.333, 0.0), 1920x1440@(33.333, 0.0), 1920x1088@(33.333, 0.0), 1920x1080@(33.333, 0.0), 1600x1200@(33.333, 0.0), 1600x720@(33.333, 0.0), 1560x720@(33.333, 0.0), 1560x704@(33.333, 0.0), 1520x720@(33.333, 0.0), 1440x1088@(33.333, 0.0), 1440x1080@(33.333, 0.0), 1440x720@(33.333, 0.0), 1280x960@(33.333, 0.0), 1280x720@(33.333, 0.0), 1088x1088@(33.333, 0.0), 1080x1080@(33.333, 0.0), 1080x720@(33.333, 0.0), 960x720@(33.333, 0.0), 960x544@(33.333, 0.0), 800x400@(33.333, 0.0), 720x720@(33.333, 0.0), 720x480@(33.333, 0.0), 640x480@(33.333, 0.0), 640x360@(33.333, 0.0), 352x288@(33.333, 0.0), 320x240@(33.333, 0.0), 192x144@(33.333, 0.0), 192x108@(33.333, 0.0), 176x144@(33.333, 0.0), 160x96@(33.333, 0.0), 4000x3000@(66.667, 0.0)]
+
+YV12 sizes: 
+[3840x2160@(33.333, 33.3), 4000x2256@(50.000, 0.0), 4000x2252@(33.333, 0.0), 4000x1800@(50.000, 0.0), 3840x2160@(33.333, 33.3), 3264x2448@(50.000, 0.0), 3264x1840@(33.333, 0.0), 3264x1632@(50.000, 0.0), 3264x1504@(33.333, 0.0), 3264x1472@(33.333, 0.0), 3264x1344@(33.333, 0.0), 3000x3000@(50.000, 0.0), 2912x1472@(33.333, 0.0), 2912x1344@(33.333, 0.0), 2560x1920@(33.333, 0.0), 2560x1440@(33.333, 0.0), 2560x1080@(33.333, 0.0), 2400x1080@(33.333, 0.0), 2304x1728@(33.333, 0.0), 2160x1080@(33.333, 0.0), 1920x1440@(33.333, 0.0), 1920x1088@(33.333, 0.0), 1920x1080@(33.333, 0.0), 1600x1200@(33.333, 0.0), 1600x720@(33.333, 0.0), 1560x720@(33.333, 0.0), 1560x704@(33.333, 0.0), 1520x720@(33.333, 0.0), 1440x1088@(33.333, 0.0), 1440x1080@(33.333, 0.0), 1440x720@(33.333, 0.0), 1280x960@(33.333, 0.0), 1280x720@(33.333, 0.0), 1088x1088@(33.333, 0.0), 1080x1080@(33.333, 0.0), 1080x720@(33.333, 0.0), 960x720@(33.333, 0.0), 960x544@(33.333, 0.0), 800x400@(33.333, 0.0), 720x720@(33.333, 0.0), 720x480@(33.333, 0.0), 640x480@(33.333, 0.0), 640x360@(33.333, 0.0), 352x288@(33.333, 0.0), 320x240@(33.333, 0.0), 192x144@(33.333, 0.0), 192x108@(33.333, 0.0), 176x144@(33.333, 0.0), 160x96@(33.333, 0.0), 4000x3000@(66.667, 0.0)]
+
+HEIC sizes: 
+[192x108@(33.333, 1.3), 160x96@(33.333, 1.0), 4000x2256@(50.000, 62.2), 4000x2252@(33.333, 62.1), 4000x1800@(50.000, 49.6), 3840x2160@(33.333, 57.1), 3264x2448@(50.000, 55.0), 3264x1840@(33.333, 41.4), 3264x1632@(50.000, 36.7), 3264x1504@(33.333, 33.8), 3264x1472@(33.333, 33.1), 3264x1344@(33.333, 30.2), 3000x3000@(50.000, 62.0), 2912x1472@(33.333, 29.5), 2912x1344@(33.333, 27.0), 2560x1920@(33.333, 33.9), 2560x1440@(33.333, 25.4), 2560x1080@(33.333, 19.0), 2400x1080@(33.333, 17.9), 2304x1728@(33.333, 27.4), 2160x1080@(33.333, 16.1), 1920x1440@(33.333, 19.0), 1920x1088@(33.333, 14.4), 1920x1080@(33.333, 14.3), 1600x1200@(33.333, 13.2), 1600x720@(33.333, 15.2), 1560x720@(33.333, 14.9), 1560x704@(33.333, 14.5), 1520x720@(33.333, 14.5), 1440x1088@(33.333, 10.8), 1440x1080@(33.333, 10.7), 1440x720@(33.333, 13.7), 1280x960@(33.333, 16.3), 1280x720@(33.333, 12.2), 1088x1088@(33.333, 15.7), 1080x1080@(33.333, 15.4), 1080x720@(33.333, 10.3), 960x720@(33.333, 9.1), 960x544@(33.333, 12.6), 800x400@(33.333, 7.7), 720x720@(33.333, 12.5), 720x480@(33.333, 8.3), 640x480@(33.333, 7.4), 640x360@(33.333, 5.6), 352x288@(33.333, 6.4), 320x240@(33.333, 4.9), 192x144@(33.333, 1.7), 176x144@(33.333, 1.6), 4000x3000@(66.667, 82.7)]
+
+ImageReader sizes: 
+[4000x2256@(50.000, 0.0), 4000x2252@(33.333, 0.0), 4000x1800@(50.000, 0.0), 3840x2160@(33.333, 0.0), 3264x2448@(50.000, 0.0), 3264x1840@(33.333, 0.0), 3264x1632@(50.000, 0.0), 3264x1504@(33.333, 0.0), 3264x1472@(33.333, 0.0), 3264x1344@(33.333, 0.0), 3000x3000@(50.000, 0.0), 2912x1472@(33.333, 0.0), 2912x1344@(33.333, 0.0), 2560x1920@(33.333, 0.0), 2560x1440@(33.333, 0.0), 2560x1080@(33.333, 0.0), 2400x1080@(33.333, 0.0), 2304x1728@(33.333, 0.0), 2160x1080@(33.333, 0.0), 1920x1440@(33.333, 0.0), 1920x1088@(33.333, 0.0), 1920x1080@(33.333, 0.0), 1600x1200@(33.333, 0.0), 1600x720@(33.333, 0.0), 1560x720@(33.333, 0.0), 1560x704@(33.333, 0.0), 1520x720@(33.333, 0.0), 1440x1088@(33.333, 0.0), 1440x1080@(33.333, 0.0), 1440x720@(33.333, 0.0), 1280x960@(33.333, 0.0), 1280x720@(33.333, 0.0), 1088x1088@(33.333, 0.0), 1080x1080@(33.333, 0.0), 1080x720@(33.333, 0.0), 960x720@(33.333, 0.0), 960x544@(33.333, 0.0), 800x400@(33.333, 0.0), 720x720@(33.333, 0.0), 720x480@(33.333, 0.0), 640x480@(33.333, 0.0), 640x360@(33.333, 0.0), 352x288@(33.333, 0.0), 320x240@(33.333, 0.0), 192x144@(33.333, 0.0), 192x108@(33.333, 0.0), 176x144@(33.333, 0.0), 160x96@(33.333, 0.0)]
+
+SurfaceTexture sizes: 
+[4000x2256@(50.000, 0.0), 4000x2252@(33.333, 0.0), 4000x1800@(50.000, 0.0), 3840x2160@(33.333, 0.0), 3264x2448@(50.000, 0.0), 3264x1840@(33.333, 0.0), 3264x1632@(50.000, 0.0), 3264x1504@(33.333, 0.0), 3264x1472@(33.333, 0.0), 3264x1344@(33.333, 0.0), 3000x3000@(50.000, 0.0), 2912x1472@(33.333, 0.0), 2912x1344@(33.333, 0.0), 2560x1920@(33.333, 0.0), 2560x1440@(33.333, 0.0), 2560x1080@(33.333, 0.0), 2400x1080@(33.333, 0.0), 2304x1728@(33.333, 0.0), 2160x1080@(33.333, 0.0), 1920x1440@(33.333, 0.0), 1920x1088@(33.333, 0.0), 1920x1080@(33.333, 0.0), 1600x1200@(33.333, 0.0), 1600x720@(33.333, 0.0), 1560x720@(33.333, 0.0), 1560x704@(33.333, 0.0), 1520x720@(33.333, 0.0), 1440x1088@(33.333, 0.0), 1440x1080@(33.333, 0.0), 1440x720@(33.333, 0.0), 1280x960@(33.333, 0.0), 1280x720@(33.333, 0.0), 1088x1088@(33.333, 0.0), 1080x1080@(33.333, 0.0), 1080x720@(33.333, 0.0), 960x720@(33.333, 0.0), 960x544@(33.333, 0.0), 800x400@(33.333, 0.0), 720x720@(33.333, 0.0), 720x480@(33.333, 0.0), 640x480@(33.333, 0.0), 640x360@(33.333, 0.0), 352x288@(33.333, 0.0), 320x240@(33.333, 0.0), 192x144@(33.333, 0.0), 192x108@(33.333, 0.0), 176x144@(33.333, 0.0), 160x96@(33.333, 0.0)]
+
+Allocation sizes: 
+[4000x2256@(50.000, 0.0), 4000x2252@(33.333, 0.0), 4000x1800@(50.000, 0.0), 3840x2160@(33.333, 0.0), 3264x2448@(50.000, 0.0), 3264x1840@(33.333, 0.0), 3264x1632@(50.000, 0.0), 3264x1504@(33.333, 0.0), 3264x1472@(33.333, 0.0), 3264x1344@(33.333, 0.0), 3000x3000@(50.000, 0.0), 2912x1472@(33.333, 0.0), 2912x1344@(33.333, 0.0), 2560x1920@(33.333, 0.0), 2560x1440@(33.333, 0.0), 2560x1080@(33.333, 0.0), 2400x1080@(33.333, 0.0), 2304x1728@(33.333, 0.0), 2160x1080@(33.333, 0.0), 1920x1440@(33.333, 0.0), 1920x1088@(33.333, 0.0), 1920x1080@(33.333, 0.0), 1600x1200@(33.333, 0.0), 1600x720@(33.333, 0.0), 1560x720@(33.333, 0.0), 1560x704@(33.333, 0.0), 1520x720@(33.333, 0.0), 1440x1088@(33.333, 0.0), 1440x1080@(33.333, 0.0), 1440x720@(33.333, 0.0), 1280x960@(33.333, 0.0), 1280x720@(33.333, 0.0), 1088x1088@(33.333, 0.0), 1080x1080@(33.333, 0.0), 1080x720@(33.333, 0.0), 960x720@(33.333, 0.0), 960x544@(33.333, 0.0), 800x400@(33.333, 0.0), 720x720@(33.333, 0.0), 720x480@(33.333, 0.0), 640x480@(33.333, 0.0), 640x360@(33.333, 0.0), 352x288@(33.333, 0.0), 320x240@(33.333, 0.0), 192x144@(33.333, 0.0), 192x108@(33.333, 0.0), 176x144@(33.333, 0.0), 160x96@(33.333, 0.0)]
+
+MediaCodec sizes: 
+[4000x2256@(50.000, 0.0), 4000x2252@(33.333, 0.0), 4000x1800@(50.000, 0.0), 3840x2160@(33.333, 0.0), 3264x2448@(50.000, 0.0), 3264x1840@(33.333, 0.0), 3264x1632@(50.000, 0.0), 3264x1504@(33.333, 0.0), 3264x1472@(33.333, 0.0), 3264x1344@(33.333, 0.0), 3000x3000@(50.000, 0.0), 2912x1472@(33.333, 0.0), 2912x1344@(33.333, 0.0), 2560x1920@(33.333, 0.0), 2560x1440@(33.333, 0.0), 2560x1080@(33.333, 0.0), 2400x1080@(33.333, 0.0), 2304x1728@(33.333, 0.0), 2160x1080@(33.333, 0.0), 1920x1440@(33.333, 0.0), 1920x1088@(33.333, 0.0), 1920x1080@(33.333, 0.0), 1600x1200@(33.333, 0.0), 1600x720@(33.333, 0.0), 1560x720@(33.333, 0.0), 1560x704@(33.333, 0.0), 1520x720@(33.333, 0.0), 1440x1088@(33.333, 0.0), 1440x1080@(33.333, 0.0), 1440x720@(33.333, 0.0), 1280x960@(33.333, 0.0), 1280x720@(33.333, 0.0), 1088x1088@(33.333, 0.0), 1080x1080@(33.333, 0.0), 1080x720@(33.333, 0.0), 960x720@(33.333, 0.0), 960x544@(33.333, 0.0), 800x400@(33.333, 0.0), 720x720@(33.333, 0.0), 720x480@(33.333, 0.0), 640x480@(33.333, 0.0), 640x360@(33.333, 0.0), 352x288@(33.333, 0.0), 320x240@(33.333, 0.0), 192x144@(33.333, 0.0), 192x108@(33.333, 0.0), 176x144@(33.333, 0.0), 160x96@(33.333, 0.0)]
+
+MediaRecorder sizes: 
+[4000x2256@(50.000, 0.0), 4000x2252@(33.333, 0.0), 4000x1800@(50.000, 0.0), 3840x2160@(33.333, 0.0), 3264x2448@(50.000, 0.0), 3264x1840@(33.333, 0.0), 3264x1632@(50.000, 0.0), 3264x1504@(33.333, 0.0), 3264x1472@(33.333, 0.0), 3264x1344@(33.333, 0.0), 3000x3000@(50.000, 0.0), 2912x1472@(33.333, 0.0), 2912x1344@(33.333, 0.0), 2560x1920@(33.333, 0.0), 2560x1440@(33.333, 0.0), 2560x1080@(33.333, 0.0), 2400x1080@(33.333, 0.0), 2304x1728@(33.333, 0.0), 2160x1080@(33.333, 0.0), 1920x1440@(33.333, 0.0), 1920x1088@(33.333, 0.0), 1920x1080@(33.333, 0.0), 1600x1200@(33.333, 0.0), 1600x720@(33.333, 0.0), 1560x720@(33.333, 0.0), 1560x704@(33.333, 0.0), 1520x720@(33.333, 0.0), 1440x1088@(33.333, 0.0), 1440x1080@(33.333, 0.0), 1440x720@(33.333, 0.0), 1280x960@(33.333, 0.0), 1280x720@(33.333, 0.0), 1088x1088@(33.333, 0.0), 1080x1080@(33.333, 0.0), 1080x720@(33.333, 0.0), 960x720@(33.333, 0.0), 960x544@(33.333, 0.0), 800x400@(33.333, 0.0), 720x720@(33.333, 0.0), 720x480@(33.333, 0.0), 640x480@(33.333, 0.0), 640x360@(33.333, 0.0), 352x288@(33.333, 0.0), 320x240@(33.333, 0.0), 192x144@(33.333, 0.0), 192x108@(33.333, 0.0), 176x144@(33.333, 0.0), 160x96@(33.333, 0.0)]
+
+High Speed sizes: 
+[1280x720 @([[30, 120], [120, 120]]), 640x480 @([[30, 120], [120, 120]])]
+
+Camera characteristics:
+
+android.colorCorrection.availableAberrationModes:  [0]
+android.control.aeAvailableAntibandingModes:  [0, 1, 2, 3]
+android.control.aeAvailableModes:  [0, 1, 2, 3]
+android.control.aeAvailableTargetFpsRanges:  [[10, 10], [15, 15], [15, 20], [20, 20], [24, 24], [14, 30], [15, 30], [30, 30]]
+android.control.aeCompensationRange:  [-24, 24]
+android.control.aeCompensationStep:  1/6
+android.control.aeLockAvailable:  true
+android.control.afAvailableModes:  [0, 1, 2, 3, 4]
+android.control.availableEffects:  [0]
+android.control.availableModes:  [0, 1, 2, 3]
+android.control.availableSceneModes:  [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18]
+android.control.availableVideoStabilizationModes:  [0, 1]
+android.control.awbAvailableModes:  [0, 1, 2, 3, 4, 5, 6, 7, 8]
+android.control.awbLockAvailable:  true
+android.control.maxRegionsAe:  1
+android.control.maxRegionsAf:  1
+android.control.maxRegionsAwb:  1
+android.control.postRawSensitivityBoostRange:  [100, 100]
+android.control.zoomRatioRange:  [1.0, 10.0]
+android.edge.availableEdgeModes:  [0, 1, 2, 3]
+android.flash.info.available:  true
+android.hotPixel.availableHotPixelModes:  [0, 1, 2]
+android.info.supportedHardwareLevel:  3
+android.jpeg.availableThumbnailSizes:  [0x0, 160x96, 192x108, 256x144, 256x192]
+android.lens.facing:  1
+android.lens.info.availableApertures:  [1.7]
+android.lens.info.availableFilterDensities:  [0.0]
+android.lens.info.availableFocalLengths:  [5.24]
+android.lens.info.availableOpticalStabilization:  [0]
+android.lens.info.focusDistanceCalibration:  0
+android.lens.info.hyperfocalDistance:  0.1
+android.lens.info.minimumFocusDistance:  10.0
+android.noiseReduction.availableNoiseReductionModes:  [0, 1, 2, 3, 4]
+android.reprocess.maxCaptureStall:  3
+android.request.availableCapabilities:  [0, 1, 2, 5, 3, 6, 7, 9]
+android.request.maxNumInputStreams:  1
+android.request.maxNumOutputProc:  3
+android.request.maxNumOutputProcStalling:  1
+android.request.maxNumOutputRaw:  1
+android.request.partialResultCount:  10
+android.request.pipelineMaxDepth:  8
+android.scaler.availableMaxDigitalZoom:  10.0
+android.scaler.croppingType:  0
+android.scaler.mandatoryStreamCombinations:  [android.hardware.camera2.params.MandatoryStreamCombination@b72c97e4, android.hardware.camera2.params.MandatoryStreamCombination@cd9a96a7, android.hardware.camera2.params.MandatoryStreamCombination@2b7f155, android.hardware.camera2.params.MandatoryStreamCombination@3b4d27d4, android.hardware.camera2.params.MandatoryStreamCombination@1f3abb49, android.hardware.camera2.params.MandatoryStreamCombination@38729769, android.hardware.camera2.params.MandatoryStreamCombination@8f7261c7, android.hardware.camera2.params.MandatoryStreamCombination@5cca8d5d, android.hardware.camera2.params.MandatoryStreamCombination@cba61102, android.hardware.camera2.params.MandatoryStreamCombination@f00a4ef3, android.hardware.camera2.params.MandatoryStreamCombination@8cd12f23, android.hardware.camera2.params.MandatoryStreamCombination@a4d9a2ab, android.hardware.camera2.params.MandatoryStreamCombination@e393e7f6, android.hardware.camera2.params.MandatoryStreamCombination@90dbf4f4, android.hardware.camera2.params.MandatoryStreamCombination@e47a2e29, android.hardware.camera2.params.MandatoryStreamCombination@fff3e2e8, android.hardware.camera2.params.MandatoryStreamCombination@ad6fb48d, android.hardware.camera2.params.MandatoryStreamCombination@7b347ce4, android.hardware.camera2.params.MandatoryStreamCombination@3f599245, android.hardware.camera2.params.MandatoryStreamCombination@ca80c57c, android.hardware.camera2.params.MandatoryStreamCombination@29235d92, android.hardware.camera2.params.MandatoryStreamCombination@1cd52e4b, android.hardware.camera2.params.MandatoryStreamCombination@a7047972, android.hardware.camera2.params.MandatoryStreamCombination@b79a637, android.hardware.camera2.params.MandatoryStreamCombination@1cb51f50, android.hardware.camera2.params.MandatoryStreamCombination@a3835cfe, android.hardware.camera2.params.MandatoryStreamCombination@ce74e8e0, android.hardware.camera2.params.MandatoryStreamCombination@e5c37dba, android.hardware.camera2.params.MandatoryStreamCombination@3b6b3e7b, android.hardware.camera2.params.MandatoryStreamCombination@5c19a92e, android.hardware.camera2.params.MandatoryStreamCombination@773aed93, android.hardware.camera2.params.MandatoryStreamCombination@84b61014, android.hardware.camera2.params.MandatoryStreamCombination@79dd809d, android.hardware.camera2.params.MandatoryStreamCombination@5243191c, android.hardware.camera2.params.MandatoryStreamCombination@a58de736, android.hardware.camera2.params.MandatoryStreamCombination@dd5c051f, android.hardware.camera2.params.MandatoryStreamCombination@e37e897, android.hardware.camera2.params.MandatoryStreamCombination@d1e8f732, android.hardware.camera2.params.MandatoryStreamCombination@46a3eae6, android.hardware.camera2.params.MandatoryStreamCombination@ce0d053d, android.hardware.camera2.params.MandatoryStreamCombination@a257871, android.hardware.camera2.params.MandatoryStreamCombination@ab279422, android.hardware.camera2.params.MandatoryStreamCombination@121dab65, android.hardware.camera2.params.MandatoryStreamCombination@4fa6f8d, android.hardware.camera2.params.MandatoryStreamCombination@e1c65f90, android.hardware.camera2.params.MandatoryStreamCombination@952d6dbe, android.hardware.camera2.params.MandatoryStreamCombination@eba9dd2e, android.hardware.camera2.params.MandatoryStreamCombination@411117a9]
+android.scaler.streamConfigurationMap:  StreamConfiguration(Outputs([w:4000, h:3000, format:RAW_SENSOR(32), min_duration:33333333, stall:33333333], [w:4000, h:2256, format:JPEG(256), min_duration:33333333, stall:33333333], [w:4000, h:2252, format:JPEG(256), min_duration:33333333, stall:33333333], [w:4000, h:1800, format:JPEG(256), min_duration:33333333, stall:33333333], [w:3840, h:2160, format:JPEG(256), min_duration:33333333, stall:33333333], [w:3264, h:2448, format:JPEG(256), min_duration:50000000, stall:33333333], [w:3264, h:1840, format:JPEG(256), min_duration:33333333, stall:33333333], [w:3264, h:1632, format:JPEG(256), min_duration:33333333, stall:33333333], [w:3264, h:1504, format:JPEG(256), min_duration:33333333, stall:33333333], [w:3264, h:1472, format:JPEG(256), min_duration:33333333, stall:33333333], [w:3264, h:1344, format:JPEG(256), min_duration:33333333, stall:33333333], [w:3000, h:3000, format:JPEG(256), min_duration:33333333, stall:33333333], [w:2560, h:1920, format:JPEG(256), min_duration:33333333, stall:33333333], [w:2560, h:1080, format:JPEG(256), min_duration:33333333, stall:33333333], [w:1920, h:1440, format:JPEG(256), min_duration:33333333, stall:33333333], [w:1920, h:1088, format:JPEG(256), min_duration:33333333, stall:33333333], [w:1920, h:1080, format:JPEG(256), min_duration:33333333, stall:33333333], [w:1600, h:720, format:JPEG(256), min_duration:33333333, stall:33333333], [w:1560, h:720, format:JPEG(256), min_duration:33333333, stall:33333333], [w:1520, h:720, format:JPEG(256), min_duration:33333333, stall:33333333], [w:1440, h:1088, format:JPEG(256), min_duration:33333333, stall:33333333], [w:1440, h:720, format:JPEG(256), min_duration:33333333, stall:33333333], [w:1280, h:960, format:JPEG(256), min_duration:33333333, stall:33333333], [w:1280, h:720, format:JPEG(256), min_duration:33333333, stall:33333333], [w:1080, h:720, format:JPEG(256), min_duration:33333333, stall:33333333], [w:960, h:720, format:JPEG(256), min_duration:33333333, stall:33333333], [w:960, h:544, format:JPEG(256), min_duration:33333333, stall:33333333], [w:720, h:720, format:JPEG(256), min_duration:33333333, stall:33333333], [w:640, h:480, format:JPEG(256), min_duration:33333333, stall:33333333], [w:352, h:288, format:JPEG(256), min_duration:33333333, stall:33333333], [w:320, h:240, format:JPEG(256), min_duration:33333333, stall:33333333], [w:176, h:144, format:JPEG(256), min_duration:33333333, stall:33333333], [w:4000, h:2256, format:PRIVATE(34), min_duration:50000000, stall:0], [w:4000, h:2252, format:PRIVATE(34), min_duration:33333333, stall:0], [w:4000, h:1800, format:PRIVATE(34), min_duration:50000000, stall:0], [w:3840, h:2160, format:PRIVATE(34), min_duration:33333333, stall:0], [w:3264, h:2448, format:PRIVATE(34), min_duration:50000000, stall:0], [w:3264, h:1840, format:PRIVATE(34), min_duration:33333333, stall:0], [w:3264, h:1632, format:PRIVATE(34), min_duration:50000000, stall:0], [w:3264, h:1504, format:PRIVATE(34), min_duration:33333333, stall:0], [w:3264, h:1472, format:PRIVATE(34), min_duration:33333333, stall:0], [w:3264, h:1344, format:PRIVATE(34), min_duration:33333333, stall:0], [w:3000, h:3000, format:PRIVATE(34), min_duration:50000000, stall:0], [w:2912, h:1472, format:PRIVATE(34), min_duration:33333333, stall:0], [w:2912, h:1344, format:PRIVATE(34), min_duration:33333333, stall:0], [w:2560, h:1920, format:PRIVATE(34), min_duration:33333333, stall:0], [w:2560, h:1440, format:PRIVATE(34), min_duration:33333333, stall:0], [w:2560, h:1080, format:PRIVATE(34), min_duration:33333333, stall:0], [w:2400, h:1080, format:PRIVATE(34), min_duration:33333333, stall:0], [w:2304, h:1728, format:PRIVATE(34), min_duration:33333333, stall:0], [w:2160, h:1080, format:PRIVATE(34), min_duration:33333333, stall:0], [w:1920, h:1440, format:PRIVATE(34), min_duration:33333333, stall:0], [w:1920, h:1088, format:PRIVATE(34), min_duration:33333333, stall:0], [w:1920, h:1080, format:PRIVATE(34), min_duration:33333333, stall:0], [w:1600, h:1200, format:PRIVATE(34), min_duration:33333333, stall:0], [w:1600, h:720, format:PRIVATE(34), min_duration:33333333, stall:0], [w:1560, h:720, format:PRIVATE(34), min_duration:33333333, stall:0], [w:1560, h:704, format:PRIVATE(34), min_duration:33333333, stall:0], [w:1520, h:720, format:PRIVATE(34), min_duration:33333333, stall:0], [w:1440, h:1088, format:PRIVATE(34), min_duration:33333333, stall:0], [w:1440, h:1080, format:PRIVATE(34), min_duration:33333333, stall:0], [w:1440, h:720, format:PRIVATE(34), min_duration:33333333, stall:0], [w:1280, h:960, format:PRIVATE(34), min_duration:33333333, stall:0], [w:1280, h:720, format:PRIVATE(34), min_duration:33333333, stall:0], [w:1088, h:1088, format:PRIVATE(34), min_duration:33333333, stall:0], [w:1080, h:1080, format:PRIVATE(34), min_duration:33333333, stall:0], [w:1080, h:720, format:PRIVATE(34), min_duration:33333333, stall:0], [w:960, h:720, format:PRIVATE(34), min_duration:33333333, stall:0], [w:960, h:544, format:PRIVATE(34), min_duration:33333333, stall:0], [w:800, h:400, format:PRIVATE(34), min_duration:33333333, stall:0], [w:720, h:720, format:PRIVATE(34), min_duration:33333333, stall:0], [w:720, h:480, format:PRIVATE(34), min_duration:33333333, stall:0], [w:640, h:480, format:PRIVATE(34), min_duration:33333333, stall:0], [w:640, h:360, format:PRIVATE(34), min_duration:33333333, stall:0], [w:352, h:288, format:PRIVATE(34), min_duration:33333333, stall:0], [w:320, h:240, format:PRIVATE(34), min_duration:33333333, stall:0], [w:192, h:144, format:PRIVATE(34), min_duration:33333333, stall:0], [w:192, h:108, format:PRIVATE(34), min_duration:33333333, stall:0], [w:176, h:144, format:PRIVATE(34), min_duration:33333333, stall:0], [w:160, h:96, format:PRIVATE(34), min_duration:33333333, stall:0], [w:4000, h:2256, format:YUV_420_888(35), min_duration:50000000, stall:0], [w:4000, h:2252, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:4000, h:1800, format:YUV_420_888(35), min_duration:50000000, stall:0], [w:3840, h:2160, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:3264, h:2448, format:YUV_420_888(35), min_duration:50000000, stall:0], [w:3264, h:1840, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:3264, h:1632, format:YUV_420_888(35), min_duration:50000000, stall:0], [w:3264, h:1504, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:3264, h:1472, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:3264, h:1344, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:3000, h:3000, format:YUV_420_888(35), min_duration:50000000, stall:0], [w:2912, h:1472, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:2912, h:1344, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:2560, h:1920, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:2560, h:1440, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:2560, h:1080, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:2400, h:1080, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:2304, h:1728, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:2160, h:1080, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:1920, h:1440, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:1920, h:1088, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:1920, h:1080, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:1600, h:1200, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:1600, h:720, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:1560, h:720, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:1560, h:704, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:1520, h:720, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:1440, h:1088, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:1440, h:1080, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:1440, h:720, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:1280, h:960, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:1280, h:720, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:1088, h:1088, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:1080, h:1080, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:1080, h:720, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:960, h:720, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:960, h:544, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:800, h:400, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:720, h:720, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:720, h:480, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:640, h:480, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:640, h:360, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:352, h:288, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:320, h:240, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:192, h:144, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:192, h:108, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:176, h:144, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:160, h:96, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:3840, h:2160, format:YV12(842094169), min_duration:33333333, stall:33333333], [w:4000, h:2256, format:YV12(842094169), min_duration:50000000, stall:0], [w:4000, h:2252, format:YV12(842094169), min_duration:33333333, stall:0], [w:4000, h:1800, format:YV12(842094169), min_duration:50000000, stall:0], [w:3840, h:2160, format:YV12(842094169), min_duration:33333333, stall:33333333], [w:3264, h:2448, format:YV12(842094169), min_duration:50000000, stall:0], [w:3264, h:1840, format:YV12(842094169), min_duration:33333333, stall:0], [w:3264, h:1632, format:YV12(842094169), min_duration:50000000, stall:0], [w:3264, h:1504, format:YV12(842094169), min_duration:33333333, stall:0], [w:3264, h:1472, format:YV12(842094169), min_duration:33333333, stall:0], [w:3264, h:1344, format:YV12(842094169), min_duration:33333333, stall:0], [w:3000, h:3000, format:YV12(842094169), min_duration:50000000, stall:0], [w:2912, h:1472, format:YV12(842094169), min_duration:33333333, stall:0], [w:2912, h:1344, format:YV12(842094169), min_duration:33333333, stall:0], [w:2560, h:1920, format:YV12(842094169), min_duration:33333333, stall:0], [w:2560, h:1440, format:YV12(842094169), min_duration:33333333, stall:0], [w:2560, h:1080, format:YV12(842094169), min_duration:33333333, stall:0], [w:2400, h:1080, format:YV12(842094169), min_duration:33333333, stall:0], [w:2304, h:1728, format:YV12(842094169), min_duration:33333333, stall:0], [w:2160, h:1080, format:YV12(842094169), min_duration:33333333, stall:0], [w:1920, h:1440, format:YV12(842094169), min_duration:33333333, stall:0], [w:1920, h:1088, format:YV12(842094169), min_duration:33333333, stall:0], [w:1920, h:1080, format:YV12(842094169), min_duration:33333333, stall:0], [w:1600, h:1200, format:YV12(842094169), min_duration:33333333, stall:0], [w:1600, h:720, format:YV12(842094169), min_duration:33333333, stall:0], [w:1560, h:720, format:YV12(842094169), min_duration:33333333, stall:0], [w:1560, h:704, format:YV12(842094169), min_duration:33333333, stall:0], [w:1520, h:720, format:YV12(842094169), min_duration:33333333, stall:0], [w:1440, h:1088, format:YV12(842094169), min_duration:33333333, stall:0], [w:1440, h:1080, format:YV12(842094169), min_duration:33333333, stall:0], [w:1440, h:720, format:YV12(842094169), min_duration:33333333, stall:0], [w:1280, h:960, format:YV12(842094169), min_duration:33333333, stall:0], [w:1280, h:720, format:YV12(842094169), min_duration:33333333, stall:0], [w:1088, h:1088, format:YV12(842094169), min_duration:33333333, stall:0], [w:1080, h:1080, format:YV12(842094169), min_duration:33333333, stall:0], [w:1080, h:720, format:YV12(842094169), min_duration:33333333, stall:0], [w:960, h:720, format:YV12(842094169), min_duration:33333333, stall:0], [w:960, h:544, format:YV12(842094169), min_duration:33333333, stall:0], [w:800, h:400, format:YV12(842094169), min_duration:33333333, stall:0], [w:720, h:720, format:YV12(842094169), min_duration:33333333, stall:0], [w:720, h:480, format:YV12(842094169), min_duration:33333333, stall:0], [w:640, h:480, format:YV12(842094169), min_duration:33333333, stall:0], [w:640, h:360, format:YV12(842094169), min_duration:33333333, stall:0], [w:352, h:288, format:YV12(842094169), min_duration:33333333, stall:0], [w:320, h:240, format:YV12(842094169), min_duration:33333333, stall:0], [w:192, h:144, format:YV12(842094169), min_duration:33333333, stall:0], [w:192, h:108, format:YV12(842094169), min_duration:33333333, stall:0], [w:176, h:144, format:YV12(842094169), min_duration:33333333, stall:0], [w:160, h:96, format:YV12(842094169), min_duration:33333333, stall:0], [w:192, h:108, format:HEIC(1212500294), min_duration:33333333, stall:1310679], [w:160, h:96, format:HEIC(1212500294), min_duration:33333333, stall:970873], [w:4000, h:2256, format:HEIC(1212500294), min_duration:50000000, stall:62169316], [w:4000, h:2252, format:HEIC(1212500294), min_duration:33333333, stall:62059080], [w:4000, h:1800, format:HEIC(1212500294), min_duration:50000000, stall:49603176], [w:3840, h:2160, format:HEIC(1212500294), min_duration:33333333, stall:57142856], [w:3264, h:2448, format:HEIC(1212500294), min_duration:50000000, stall:55047616], [w:3264, h:1840, format:HEIC(1212500294), min_duration:33333333, stall:41375660], [w:3264, h:1632, format:HEIC(1212500294), min_duration:50000000, stall:36698412], [w:3264, h:1504, format:HEIC(1212500294), min_duration:33333333, stall:33820104], [w:3264, h:1472, format:HEIC(1212500294), min_duration:33333333, stall:33100530], [w:3264, h:1344, format:HEIC(1212500294), min_duration:33333333, stall:30222222], [w:3000, h:3000, format:HEIC(1212500294), min_duration:50000000, stall:62003968], [w:2912, h:1472, format:HEIC(1212500294), min_duration:33333333, stall:29530866], [w:2912, h:1344, format:HEIC(1212500294), min_duration:33333333, stall:26962962], [w:2560, h:1920, format:HEIC(1212500294), min_duration:33333333, stall:33862432], [w:2560, h:1440, format:HEIC(1212500294), min_duration:33333333, stall:25396826], [w:2560, h:1080, format:HEIC(1212500294), min_duration:33333333, stall:19047620], [w:2400, h:1080, format:HEIC(1212500294), min_duration:33333333, stall:17857142], [w:2304, h:1728, format:HEIC(1212500294), min_duration:33333333, stall:27428572], [w:2160, h:1080, format:HEIC(1212500294), min_duration:33333333, stall:16071428], [w:1920, h:1440, format:HEIC(1212500294), min_duration:33333333, stall:19047620], [w:1920, h:1088, format:HEIC(1212500294), min_duration:33333333, stall:14391535], [w:1920, h:1080, format:HEIC(1212500294), min_duration:33333333, stall:14285714], [w:1600, h:1200, format:HEIC(1212500294), min_duration:33333333, stall:13227513], [w:1600, h:720, format:HEIC(1212500294), min_duration:33333333, stall:15243902], [w:1560, h:720, format:HEIC(1212500294), min_duration:33333333, stall:14862804], [w:1560, h:704, format:HEIC(1212500294), min_duration:33333333, stall:14532521], [w:1520, h:720, format:HEIC(1212500294), min_duration:33333333, stall:14481708], [w:1440, h:1088, format:HEIC(1212500294), min_duration:33333333, stall:10793651], [w:1440, h:1080, format:HEIC(1212500294), min_duration:33333333, stall:10714286], [w:1440, h:720, format:HEIC(1212500294), min_duration:33333333, stall:13719511], [w:1280, h:960, format:HEIC(1212500294), min_duration:33333333, stall:16260163], [w:1280, h:720, format:HEIC(1212500294), min_duration:33333333, stall:12195122], [w:1088, h:1088, format:HEIC(1212500294), min_duration:33333333, stall:15663956], [w:1080, h:1080, format:HEIC(1212500294), min_duration:33333333, stall:15434451], [w:1080, h:720, format:HEIC(1212500294), min_duration:33333333, stall:10289634], [w:960, h:720, format:HEIC(1212500294), min_duration:33333333, stall:9146341], [w:960, h:544, format:HEIC(1212500294), min_duration:33333333, stall:12592593], [w:800, h:400, format:HEIC(1212500294), min_duration:33333333, stall:7716049], [w:720, h:720, format:HEIC(1212500294), min_duration:33333333, stall:12500000], [w:720, h:480, format:HEIC(1212500294), min_duration:33333333, stall:8333333], [w:640, h:480, format:HEIC(1212500294), min_duration:33333333, stall:7407407], [w:640, h:360, format:HEIC(1212500294), min_duration:33333333, stall:5555555], [w:352, h:288, format:HEIC(1212500294), min_duration:33333333, stall:6407767], [w:320, h:240, format:HEIC(1212500294), min_duration:33333333, stall:4854369], [w:192, h:144, format:HEIC(1212500294), min_duration:33333333, stall:1747572], [w:176, h:144, format:HEIC(1212500294), min_duration:33333333, stall:1601941]), HighResolutionOutputs([w:4000, h:3000, format:JPEG(256), min_duration:66666666, stall:33333333], [w:4000, h:3000, format:PRIVATE(34), min_duration:66666666, stall:0], [w:4000, h:3000, format:YUV_420_888(35), min_duration:66666666, stall:0], [w:4000, h:3000, format:YV12(842094169), min_duration:66666666, stall:0], [w:4000, h:3000, format:HEIC(1212500294), min_duration:66666666, stall:82671952]), Inputs([w:4000, h:3000, format:YUV_420_888(35)]), ValidOutputFormatsForInput([in:YUV_420_888(35), out:YUV_420_888(35), JPEG(256), HEIC(1212500294)]), HighSpeedVideoConfigurations([w:1280, h:720, min_fps:30, max_fps:120], [w:1280, h:720, min_fps:120, max_fps:120], [w:640, h:480, min_fps:30, max_fps:120], [w:640, h:480, min_fps:120, max_fps:120]))
+android.sensor.availableTestPatternModes:  [0, 5]
+android.sensor.blackLevelPattern:  BlackLevelPattern([64, 64], [64, 64])
+android.sensor.calibrationTransform1:  ColorSpaceTransform([65536/65536, 0/65536, 0/65536], [0/65536, 65536/65536, 0/65536], [0/65536, 0/65536, 65536/65536])
+android.sensor.calibrationTransform2:  ColorSpaceTransform([65536/65536, 0/65536, 0/65536], [0/65536, 65536/65536, 0/65536], [0/65536, 0/65536, 65536/65536])
+android.sensor.colorTransform1:  ColorSpaceTransform([60232/65536, -6379/65536, -10760/65536], [-34057/65536, 97262/65536, 591/65536], [-8847/65536, 24951/65536, 27608/65536])
+android.sensor.colorTransform2:  ColorSpaceTransform([150544/65536, -48705/65536, -28756/65536], [-3105/65536, 82587/65536, -12949/65536], [10870/65536, 12220/65536, 5923/65536])
+android.sensor.forwardMatrix1:  ColorSpaceTransform([46737/65536, 321/65536, 16131/65536], [16659/65536, 43699/65536, 5176/65536], [-42/65536, -29512/65536, 83635/65536])
+android.sensor.forwardMatrix2:  ColorSpaceTransform([22913/65536, 2649/65536, 37628/65536], [-2731/65536, 40577/65536, 27689/65536], [-22568/65536, -58104/65536, 134753/65536])
+android.sensor.info.activeArraySize:  Rect(0, 0 - 4000, 3000)
+android.sensor.info.colorFilterArrangement:  2
+android.sensor.info.exposureTimeRange:  [100000, 30000000000]
+android.sensor.info.maxFrameDuration:  30000000000
+android.sensor.info.physicalSize:  7.68x5.76
+android.sensor.info.pixelArraySize:  4000x3000
+android.sensor.info.preCorrectionActiveArraySize:  Rect(0, 0 - 4000, 3000)
+android.sensor.info.sensitivityRange:  [50, 6400]
+android.sensor.info.timestampSource:  1
+android.sensor.info.whiteLevel:  1023
+android.sensor.maxAnalogSensitivity:  1280
+android.sensor.orientation:  90
+android.sensor.referenceIlluminant1:  21
+android.sensor.referenceIlluminant2:  17
+android.shading.availableModes:  [0, 1, 2]
+android.statistics.info.availableFaceDetectModes:  [0, 1]
+android.statistics.info.availableHotPixelMapModes:  [false]
+android.statistics.info.availableLensShadingMapModes:  [0, 1]
+android.statistics.info.maxFaceCount:  15
+android.sync.maxLatency:  0
+android.tonemap.availableToneMapModes:  [0, 1, 2]
+android.tonemap.maxCurvePoints:  101
+com.mediatek.facefeature.availableforceface3a:  [0, 1]
+com.mediatek.nrfeature.available3dnrmodes:  [0, 1]
+com.mediatek.hdrfeature.availableHdrModesPhoto:  [0, 1]
+com.mediatek.hdrfeature.availableHdrModesVideo:  [0]
+com.mediatek.hdrfeature.availableMStreamHdrModes:  [0]
+com.mediatek.hdrfeature.availableStaggerHdrModes:  [0]
+com.mediatek.mfnrfeature.availablemfbmodes:  [0]
+com.mediatek.mfnrfeature.availableaismodes:  [0]
+com.mediatek.cshotfeature.availableCShotModes:  [0, 1]
+com.mediatek.streamingfeature.availableRecordStates:  [0, 1]
+com.mediatek.streamingfeature.availableHfpsModes:  [0, 1]
+com.mediatek.streamingfeature.availableHfpsMaxResolutions:  [1920, 1080, 60, 1920, 1080, 30, 1280, 720, 30]
+com.mediatek.streamingfeature.availableHfpsEISMaxResolutions:  [1920, 1080, 30]
+com.mediatek.streamingfeature.cropOuterLinesEnable:  [0]
+com.mediatek.multicamfeature.availableMultiCamFeatureSensorManualUpdated:  [983040, 983050, 983046, 983042, 983051, 983058, 917518, 524293, 65559, 65564]
+com.mediatek.control.capture.early.notification.support:  [0, 1]
+com.mediatek.control.capture.availablepostviewmodes:  [0, 1]
+com.mediatek.control.capture.available.zsl.modes:  [0, 1]
+com.mediatek.control.capture.default.zsl.mode:  [0]
+com.mediatek.control.capture.ispMetaSizeForRaw:  [3840, 2160]
+com.mediatek.control.capture.ispMetaSizeForYuv:  [1440, 1080]
+com.mediatek.bgservicefeature.availableprereleasemodes:  [0, 1]
+com.mediatek.flashfeature.calibration.available:  [1]
+com.mediatek.flashfeature.customization.available:  [0]
+com.mediatek.smvrfeature.availableSmvrModes:  [1280, 720, 120, 4]
+com.mediatek.trackingaffeature.trackingafAvailableModes:  [0]
+com.mediatek.aovservicefeature.availableAovModes:  [0, 1]
+com.mediatek.aovservicefeature.availablePipelineConfig:  [0, 1]
+com.mediatek.aovservicefeature.availableAovImageSize:  [640, 480, 320, 240]
+com.xiaomi.beauty.availableOptions:  [123, 34, 73, 100, 77, 97, 112, 34, 58, 123, 34, 48, 49, 34, 58, 34, 115, 107, 105, 110, 83, 109, 111, 111, 116, 104, 34, 44, 34, 48, 50, 34, 58, 34, 119, 104, 105, 116, 101, 110, 34, 44, 34, 48, 51, 34, 58, 34, 115, 116, 101, 114, 101, 111, 80, 101, 114, 99, 101, 112, 116, 105, 111, 110, 34, 44, 34, 48, 52, 34, 58, 34, 101, 121, 101, 66, 114, 111, 119, 68, 121, 101, 34, 44, 34, 48, 53, 34, 58, 34, 115, 108, 105, 109, 70, 97, 99, 101, 34, 44, 34, 48, 54, 34, 58, 34, 104, 101, 97, 100, 78, 97, 114, 114, 111, 119, 34, 44, 34, 48, 55, 34, 58, 34, 104, 97, 105, 114, 80, 117, 102, 102, 121, 34, 44, 34, 48, 56, 34, 58, 34, 101, 110, 108, 97, 114, 103, 101, 69, 121, 101, 34, 44, 34, 48, 57, 34, 58, 34, 110, 111, 115, 101, 34, 44, 34, 49, 48, 34, 58, 34, 110, 111, 115, 101, 84, 105, 112, 34, 44, 34, 49, 49, 34, 58, 34, 116, 101, 109, 112, 108, 101, 34, 44, 34, 49, 50, 34, 58, 34, 99, 104, 101, 101, 107, 66, 111, 110, 101, 34, 44, 34, 49, 51, 34, 58, 34, 106, 97, 119, 34, 44, 34, 49, 52, 34, 58, 34, 99, 104, 105, 110, 34, 44, 34, 49, 53, 34, 58, 34, 108, 105, 112, 115, 34, 44, 34, 49, 54, 34, 58, 34, 104, 97, 105, 114, 108, 105, 110, 101, 34, 44, 34, 49, 55, 34, 58, 34, 102, 105, 108, 116, 101, 114, 65, 108, 112, 104, 97, 34, 44, 34, 49, 56, 34, 58, 34, 97, 109, 98, 105, 101, 110, 116, 76, 105, 103, 104, 116, 101, 110, 105, 110, 103, 84, 121, 112, 101, 34, 44, 34, 49, 57, 34, 58, 34, 34, 44, 34, 50, 48, 34, 58, 34, 34, 125, 44, 34, 73, 78, 82, 101, 103, 105, 111, 110, 34, 58, 123, 34, 70, 114, 111, 110, 116, 67, 97, 112, 116, 117, 114, 101, 34, 58, 123, 34, 66, 101, 97, 117, 116, 121, 77, 111, 100, 101, 34, 58, 49, 44, 34, 79, 112, 116, 105, 111, 110, 115, 34, 58, 91, 123, 34, 73, 100, 34, 58, 48, 49, 44, 34, 86, 97, 108, 34, 58, 51, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 50, 44, 34, 86, 97, 108, 34, 58, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 51, 44, 34, 86, 97, 108, 34, 58, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 52, 44, 34, 86, 97, 108, 34, 58, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 53, 44, 34, 86, 97, 108, 34, 58, 51, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 54, 44, 34, 86, 97, 108, 34, 58, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 55, 44, 34, 86, 97, 108, 34, 58, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 56, 44, 34, 86, 97, 108, 34, 58, 50, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 57, 44, 34, 86, 97, 108, 34, 58, 48, 125, 44, 123, 34, 73, 100, 34, 58, 49, 48, 44, 34, 86, 97, 108, 34, 58, 48, 125, 44, 123, 34, 73, 100, 34, 58, 49, 49, 44, 34, 86, 97, 108, 34, 58, 48, 125, 44, 123, 34, 73, 100, 34, 58, 49, 50, 44, 34, 86, 97, 108, 34, 58, 48, 125, 44, 123, 34, 73, 100, 34, 58, 49, 51, 44, 34, 86, 97, 108, 34, 58, 48, 125, 44, 123, 34, 73, 100, 34, 58, 49, 52, 44, 34, 86, 97, 108, 34, 58, 48, 125, 44, 123, 34, 73, 100, 34, 58, 49, 53, 44, 34, 86, 97, 108, 34, 58, 48, 125, 44, 123, 34, 73, 100, 34, 58, 49, 54, 44, 34, 86, 97, 108, 34, 58, 48, 125, 93, 125, 44, 34, 70, 114, 111, 110, 116, 80, 111, 114, 116, 114, 97, 105, 116, 34, 58, 123, 34, 66, 101, 97, 117, 116, 121, 77, 111, 100, 101, 34, 58, 49, 44, 34, 79, 112, 116, 105, 111, 110, 115, 34, 58, 91, 123, 34, 73, 100, 34, 58, 48, 49, 44, 34, 86, 97, 108, 34, 58, 52, 48, 125, 93, 125, 44, 34, 70, 114, 111, 110, 116, 82, 101, 99, 111, 114, 100, 86, 105, 100, 101, 111, 34, 58, 123, 34, 66, 101, 97, 117, 116, 121, 77, 111, 100, 101, 34, 58, 49, 44, 34, 79, 112, 116, 105, 111, 110, 115, 34, 58, 91, 123, 34, 73, 100, 34, 58, 48, 49, 44, 34, 86, 97, 108, 34, 58, 51, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 50, 44, 34, 86, 97, 108, 34, 58, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 51, 44, 34, 86, 97, 108, 34, 58, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 53, 44, 34, 86, 97, 108, 34, 58, 51, 48, 125, 93, 125, 44, 34, 70, 114, 111, 110, 116, 65, 73, 87, 97, 116, 101, 114, 109, 97, 114, 107, 34, 58, 123, 34, 66, 101, 97, 117, 116, 121, 77, 111, 100, 101, 34, 58, 50, 44, 34, 79, 112, 116, 105, 111, 110, 115, 34, 58, 91, 123, 34, 73, 100, 34, 58, 48, 49, 44, 34, 86, 97, 108, 34, 58, 52, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 53, 44, 34, 86, 97, 108, 34, 58, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 56, 44, 34, 86, 97, 108, 34, 58, 48, 125, 93, 125, 44, 34, 70, 114, 111, 110, 116, 83, 117, 112, 101, 114, 78, 105, 103, 104, 116, 34, 58, 123, 34, 66, 101, 97, 117, 116, 121, 77, 111, 100, 101, 34, 58, 50, 44, 34, 79, 112, 116, 105, 111, 110, 115, 34, 58, 91, 123, 34, 73, 100, 34, 58, 48, 49, 44, 34, 86, 97, 108, 34, 58, 52, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 53, 44, 34, 86, 97, 108, 34, 58, 52, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 56, 44, 34, 86, 97, 108, 34, 58, 48, 125, 93, 125, 44, 34, 70, 114, 111, 110, 116, 83, 104, 111, 114, 116, 86, 105, 100, 101, 111, 34, 58, 123, 34, 66, 101, 97, 117, 116, 121, 77, 111, 100, 101, 34, 58, 50, 44, 34, 79, 112, 116, 105, 111, 110, 115, 34, 58, 91, 123, 34, 73, 100, 34, 58, 48, 49, 44, 34, 86, 97, 108, 34, 58, 52, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 53, 44, 34, 86, 97, 108, 34, 58, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 56, 44, 34, 86, 97, 108, 34, 58, 48, 125, 93, 125, 44, 34, 70, 114, 111, 110, 116, 86, 108, 111, 103, 34, 58, 123, 34, 66, 101, 97, 117, 116, 121, 77, 111, 100, 101, 34, 58, 50, 44, 34, 79, 112, 116, 105, 111, 110, 115, 34, 58, 91, 123, 34, 73, 100, 34, 58, 48, 49, 44, 34, 86, 97, 108, 34, 58, 48, 125, 93, 125, 44, 34, 82, 101, 97, 114, 67, 97, 112, 116, 117, 114, 101, 34, 58, 123, 34, 66, 101, 97, 117, 116, 121, 77, 111, 100, 101, 34, 58, 50, 44, 34, 79, 112, 116, 105, 111, 110, 115, 34, 58, 91, 123, 34, 73, 100, 34, 58, 48, 49, 44, 34, 86, 97, 108, 34, 58, 48, 125, 93, 125, 44, 34, 82, 101, 97, 114, 80, 111, 114, 116, 114, 97, 105, 116, 34, 58, 123, 34, 66, 101, 97, 117, 116, 121, 77, 111, 100, 101, 34, 58, 50, 44, 34, 79, 112, 116, 105, 111, 110, 115, 34, 58, 91, 123, 34, 73, 100, 34, 58, 48, 49, 44, 34, 86, 97, 108, 34, 58, 48, 125, 93, 125, 44, 34, 82, 101, 97, 114, 82, 101, 99, 111, 114, 100, 86, 105, 100, 101, 111, 34, 58, 123, 34, 66, 101, 97, 117, 116, 121, 77, 111, 100, 101, 34, 58, 50, 44, 34, 79, 112, 116, 105, 111, 110, 115, 34, 58, 91, 123, 34, 73, 100, 34, 58, 48, 49, 44, 34, 86, 97, 108, 34, 58, 48, 125, 93, 125, 44, 34, 82, 101, 97, 114, 83, 104, 111, 114, 116, 86, 105, 100, 101, 111, 34, 58, 123, 34, 66, 101, 97, 117, 116, 121, 77, 111, 100, 101, 34, 58, 50, 44, 34, 79, 112, 116, 105, 111, 110, 115, 34, 58, 91, 123, 34, 73, 100, 34, 58, 48, 49, 44, 34, 86, 97, 108, 34, 58, 48, 125, 93, 125, 44, 34, 82, 101, 97, 114, 86, 108, 111, 103, 34, 58, 123, 34, 66, 101, 97, 117, 116, 121, 77, 111, 100, 101, 34, 58, 50, 44, 34, 79, 112, 116, 105, 111, 110, 115, 34, 58, 91, 123, 34, 73, 100, 34, 58, 48, 49, 44, 34, 86, 97, 108, 34, 58, 48, 125, 93, 125, 125, 44, 34, 71, 76, 82, 101, 103, 105, 111, 110, 34, 58, 123, 34, 70, 114, 111, 110, 116, 67, 97, 112, 116, 117, 114, 101, 34, 58, 123, 34, 66, 101, 97, 117, 116, 121, 77, 111, 100, 101, 34, 58, 49, 44, 34, 79, 112, 116, 105, 111, 110, 115, 34, 58, 91, 123, 34, 73, 100, 34, 58, 48, 49, 44, 34, 86, 97, 108, 34, 58, 50, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 50, 44, 34, 86, 97, 108, 34, 58, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 51, 44, 34, 86, 97, 108, 34, 58, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 52, 44, 34, 86, 97, 108, 34, 58, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 53, 44, 34, 86, 97, 108, 34, 58, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 56, 44, 34, 86, 97, 108, 34, 58, 48, 125, 93, 125, 44, 34, 70, 114, 111, 110, 116, 80, 111, 114, 116, 114, 97, 105, 116, 34, 58, 123, 34, 66, 101, 97, 117, 116, 121, 77, 111, 100, 101, 34, 58, 49, 44, 34, 79, 112, 116, 105, 111, 110, 115, 34, 58, 91, 123, 34, 73, 100, 34, 58, 48, 49, 44, 34, 86, 97, 108, 34, 58, 50, 48, 125, 93, 125, 44, 34, 70, 114, 111, 110, 116, 82, 101, 99, 111, 114, 100, 86, 105, 100, 101, 111, 34, 58, 123, 34, 66, 101, 97, 117, 116, 121, 77, 111, 100, 101, 34, 58, 49, 44, 34, 79, 112, 116, 105, 111, 110, 115, 34, 58, 91, 123, 34, 73, 100, 34, 58, 48, 49, 44, 34, 86, 97, 108, 34, 58, 50, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 50, 44, 34, 86, 97, 108, 34, 58, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 53, 44, 34, 86, 97, 108, 34, 58, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 56, 44, 34, 86, 97, 108, 34, 58, 48, 125, 93, 125, 44, 34, 70, 114, 111, 110, 116, 65, 73, 87, 97, 116, 101, 114, 109, 97, 114, 107, 34, 58, 123, 34, 66, 101, 97, 117, 116, 121, 77, 111, 100, 101, 34, 58, 50, 44, 34, 79, 112, 116, 105, 111, 110, 115, 34, 58, 91, 123, 34, 73, 100, 34, 58, 48, 49, 44, 34, 86, 97, 108, 34, 58, 50, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 53, 44, 34, 86, 97, 108, 34, 58, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 56, 44, 34, 86, 97, 108, 34, 58, 48, 125, 93, 125, 44, 34, 70, 114, 111, 110, 116, 83, 117, 112, 101, 114, 78, 105, 103, 104, 116, 34, 58, 123, 34, 66, 101, 97, 117, 116, 121, 77, 111, 100, 101, 34, 58, 50, 44, 34, 79, 112, 116, 105, 111, 110, 115, 34, 58, 91, 123, 34, 73, 100, 34, 58, 48, 49, 44, 34, 86, 97, 108, 34, 58, 50, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 50, 44, 34, 86, 97, 108, 34, 58, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 51, 44, 34, 86, 97, 108, 34, 58, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 52, 44, 34, 86, 97, 108, 34, 58, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 53, 44, 34, 86, 97, 108, 34, 58, 48, 125, 44, 123, 34, 73, 100, 34, 58, 48, 56, 44, 34, 86, 97, 108, 34, 58, 48, 125, 93, 125, 44, 34, 70, 114, 111, 110, 116, 83, 104, 111, 114, 116, 86, 105, 100, 101, 111, 34, 58, 123, 34, 66, 101, 97, 117, 116, 121, 77, 111, 100, 101, 34, 58, 50, 44, 34, 79, 112, 116, 105, 111, 110, 115, 34, 58, 91, 123, 34, 73, 100, 34, 58, 48, 49, 44, 34, 86, 97, 108, 34, 58, 48, 125, 93, 125, 44, 34, 70, 114, 111, 110, 116, 86, 108, 111, 103, 34, 58, 123, 34, 66, 101, 97, 117, 116, 121, 77, 111, 100, 101, 34, 58, 50, 44, 34, 79, 112, 116, 105, 111, 110, 115, 34, 58, 91, 123, 34, 73, 100, 34, 58, 48, 49, 44, 34, 86, 97, 108, 34, 58, 48, 125, 93, 125, 44, 34, 82, 101, 97, 114, 67, 97, 112, 116, 117, 114, 101, 34, 58, 123, 34, 66, 101, 97, 117, 116, 121, 77, 111, 100, 101, 34, 58, 50, 44, 34, 79, 112, 116, 105, 111, 110, 115, 34, 58, 91, 123, 34, 73, 100, 34, 58, 48, 49, 44, 34, 86, 97, 108, 34, 58, 48, 125, 93, 125, 44, 34, 82, 101, 97, 114, 80, 111, 114, 116, 114, 97, 105, 116, 34, 58, 123, 34, 66, 101, 97, 117, 116, 121, 77, 111, 100, 101, 34, 58, 50, 44, 34, 79, 112, 116, 105, 111, 110, 115, 34, 58, 91, 123, 34, 73, 100, 34, 58, 48, 49, 44, 34, 86, 97, 108, 34, 58, 48, 125, 93, 125, 44, 34, 82, 101, 97, 114, 82, 101, 99, 111, 114, 100, 86, 105, 100, 101, 111, 34, 58, 123, 34, 66, 101, 97, 117, 116, 121, 77, 111, 100, 101, 34, 58, 50, 44, 34, 79, 112, 116, 105, 111, 110, 115, 34, 58, 91, 123, 34, 73, 100, 34, 58, 48, 49, 44, 34, 86, 97, 108, 34, 58, 48, 125, 93, 125, 44, 34, 82, 101, 97, 114, 83, 104, 111, 114, 116, 86, 105, 100, 101, 111, 34, 58, 123, 34, 66, 101, 97, 117, 116, 121, 77, 111, 100, 101, 34, 58, 50, 44, 34, 79, 112, 116, 105, 111, 110, 115, 34, 58, 91, 123, 34, 73, 100, 34, 58, 48, 49, 44, 34, 86, 97, 108, 34, 58, 48, 125, 93, 125, 44, 34, 82, 101, 97, 114, 86, 108, 111, 103, 34, 58, 123, 34, 66, 101, 97, 117, 116, 121, 77, 111, 100, 101, 34, 58, 50, 44, 34, 79, 112, 116, 105, 111, 110, 115, 34, 58, 91, 123, 34, 73, 100, 34, 58, 48, 49, 44, 34, 86, 97, 108, 34, 58, 48, 125, 93, 125, 125, 125, 0]
+com.xiaomi.beauty.optionconfig.supported:  [1]
+com.xiaomi.camera.supportedfeatures.videoBeauty:  [1]
+com.xiaomi.camera.supportedfeatures.videofilter:  [1]
+com.xiaomi.camera.supportedfeatures.beautyMakeup:  [1]
+com.xiaomi.camera.supportedfeatures.fovcEnable:  [1]
+com.xiaomi.camera.supportedfeatures.beautyVersion:  [3]
+com.xiaomi.camera.supportedfeatures.3rdLightWeightSupported:  [1]
+com.xiaomi.capabilities.mfnr_bokeh_supported:  [1]
+com.xiaomi.qcfa.supported:  [1]
+com.xiaomi.scaler.availableStreamConfigurations:  [33, 4000, 3000, 0, 32, 4000, 3000, 0, 35, 4000, 3000, 0, 34, 4000, 3000, 0, 33, 4000, 2256, 0, 35, 4000, 2256, 0, 34, 4000, 2256, 0, 33, 4000, 1800, 0, 35, 4000, 1800, 0, 34, 4000, 1800, 0, 33, 3000, 3000, 0, 35, 3000, 3000, 0, 34, 3000, 3000, 0, 33, 1920, 1080, 0, 35, 1920, 1080, 0, 34, 1920, 1080, 0, 33, 1280, 720, 0, 35, 1280, 720, 0, 34, 1280, 720, 0, 33, 1440, 1080, 0, 35, 1440, 1080, 0, 34, 1440, 1080, 0, 33, 2400, 1080, 0, 35, 2400, 1080, 0, 34, 2400, 1080, 0, 33, 1080, 1080, 0, 35, 1080, 1080, 0, 34, 1080, 1080, 0, 33, 352, 288, 0, 35, 352, 288, 0, 34, 352, 288, 0, 33, 176, 144, 0, 35, 176, 144, 0, 34, 176, 144, 0, 33, 4000, 2252, 0, 35, 4000, 2252, 0, 34, 4000, 2252, 0, 33, 3840, 2160, 0, 35, 3840, 2160, 0, 34, 3840, 2160, 0, 842094169, 3840, 2160, 0, 33, 3264, 1840, 0, 35, 3264, 1840, 0, 34, 3264, 1840, 0]
+com.xiaomi.scaler.availableSuperResolutionStreamConfigurations:  [33, 12000, 9000, 0, 34, 12000, 9000, 0, 35, 12000, 9000, 0, 33, 1440, 1080, 0, 34, 1440, 1080, 0, 35, 1440, 1080, 0]
+com.xiaomi.precaptureaf.supported:  [1]
+com.xiaomi.capabilities.videoStabilization.previewSupported:  [1]
+com.xiaomi.capabilities.isZoomRatioSupported:  [1]
+com.xiaomi.camera.supportedfeatures.videomimovie:  [1]
+com.xiaomi.camera.supportedfeatures.colorenhancement:  [1]
+com.xiaomi.camera.supportedfeatures.insensorzoom:  [1]
+com.xiaomi.camera.supportedfeatures.isMacroMutexWithHdr:  [1]
+com.xiaomi.capabilities.videoStabilization.quality:  [6, 30, 5, 30]
+com.xiaomi.cameraid.role.cameraId:  [0]
+com.xiaomi.sensor.info.binningFactor:  [9]
+com.xiaomi.camera.supportedfeatures.superVideoFilterVersion:  [1]
+com.xiaomi.camera.supportedfeatures.QuickShotNextCaptureMask:  [127]
+com.xiaomi.camera.supportedfeatures.quickshotSensitivity:  [0, 2000, 61, 600]
+com.xiaomi.capabilities.MIVISuperNightSupportMask:  [41]
+com.xiaomi.camera.supportedfeatures.ispheifAvailable:  [1]
+
+
+Request keys:
+
+android.blackLevel.lock
+android.colorCorrection.aberrationMode
+android.colorCorrection.gains
+android.colorCorrection.mode
+android.colorCorrection.transform
+android.control.aeAntibandingMode
+android.control.aeExposureCompensation
+android.control.aeLock
+android.control.aeMode
+android.control.aePrecaptureTrigger
+android.control.aeRegions
+android.control.aeTargetFpsRange
+android.control.afMode
+android.control.afRegions
+android.control.afTrigger
+android.control.awbLock
+android.control.awbMode
+android.control.awbRegions
+android.control.captureIntent
+android.control.effectMode
+android.control.enableZsl
+android.control.mode
+android.control.postRawSensitivityBoost
+android.control.sceneMode
+android.control.videoStabilizationMode
+android.control.zoomRatio
+android.edge.mode
+android.flash.mode
+android.hotPixel.mode
+android.jpeg.gpsLocation
+android.jpeg.orientation
+android.jpeg.quality
+android.jpeg.thumbnailQuality
+android.jpeg.thumbnailSize
+android.lens.aperture
+android.lens.filterDensity
+android.lens.focalLength
+android.lens.focusDistance
+android.lens.opticalStabilizationMode
+android.noiseReduction.mode
+android.scaler.cropRegion
+android.sensor.exposureTime
+android.sensor.frameDuration
+android.sensor.sensitivity
+android.sensor.testPatternData
+android.sensor.testPatternMode
+android.shading.mode
+android.statistics.faceDetectMode
+android.statistics.hotPixelMapMode
+android.statistics.lensShadingMapMode
+android.tonemap.curve
+android.tonemap.mode
+com.mediatek.facefeature.asdmode
+com.mediatek.facefeature.forceface3a
+com.mediatek.nrfeature.3dnrmode
+com.mediatek.hdrfeature.hdrMode
+com.mediatek.hdrfeature.SessionParamhdrMode
+com.mediatek.hdrfeature.hdrState
+com.mediatek.mfnrfeature.mfbmode
+com.mediatek.mfnrfeature.aismode
+com.mediatek.mfnrfeature.dozipwithbss
+com.mediatek.cshotfeature.capture
+com.mediatek.3afeature.aeIsoSpeed
+com.mediatek.3afeature.aeMeteringMode
+com.mediatek.3afeature.aePlineIndex
+com.mediatek.3afeature.aeCustomPlineMode
+com.mediatek.3afeature.awbValue
+com.mediatek.3afeature.aishutCapture
+com.mediatek.eisfeature.eismode
+com.mediatek.eisfeature.previeweis
+com.mediatek.streamingfeature.recordState
+com.mediatek.streamingfeature.hfpsMode
+com.mediatek.streamingfeature.hdr10
+com.mediatek.streamingfeature.pipDevices
+com.mediatek.control.capture.early.notification.trigger
+com.mediatek.control.capture.flipmode
+com.mediatek.control.capture.postviewsize
+com.mediatek.control.capture.remosaicenable
+com.mediatek.control.capture.seamless.remosaicenable
+com.mediatek.control.capture.zsl.mode
+com.mediatek.control.capture.singleYuvNr
+com.mediatek.control.capture.highQualityYuv
+com.mediatek.control.capture.hintForRawReprocess
+com.mediatek.control.capture.hintForIspTuning
+com.mediatek.control.capture.hintForIspFrameCount
+com.mediatek.control.capture.hintForIspFrameIndex
+com.mediatek.control.capture.hintForIspFrameTuningIndex
+com.mediatek.control.capture.ispMetaEnable
+com.mediatek.control.capture.ispTuningRequest
+com.mediatek.control.capture.packedRaw.enable
+com.mediatek.control.capture.processRaw.enable
+com.mediatek.control.capture.raw.bpp
+com.mediatek.control.capture.singleYuvNr.mode
+com.mediatek.control.capture.inSensorZoom.mode
+com.mediatek.control.capture.hidl.jpegyuvtuning
+com.mediatek.control.capture.raw10.convertfmt
+com.mediatek.bgservicefeature.prerelease
+com.mediatek.bgservicefeature.imagereaderid
+com.mediatek.configure.setting.initrequest
+com.mediatek.configure.setting.proprietaryRequest
+com.mediatek.flashfeature.calibration.enable
+com.mediatek.flashfeature.customizedTorchDuty
+com.mediatek.smvrfeature.smvrMode
+com.mediatek.aovservicefeature.aovMode
+com.mediatek.aovservicefeature.pipelineConfig
+xiaomi.parallel.enabled
+xiaomi.parallel.path
+xiaomi.hdr.enabled
+xiaomi.capabilities.idcgSupported
+xiaomi.mivi.supernight.mode
+xiaomi.mivi.algo.disable
+xiaomi.hdr.hdrDetected
+xiaomi.ai.misd.NonSemanticScene
+xiaomi.hdr.hdrChecker.adrc
+xiaomi.hdr.hdrChecker.enabled
+xiaomi.hdr.hdrChecker
+xiaomi.distortion.ultraWideDistortionLevel
+xiaomi.distortion.distortionLevelApplied
+xiaomi.distortion.distortioFpcData
+xiaomi.multiframe.inputNum
+xiaomi.bokeh.fNumberApplied
+xiaomi.portrait.lighting
+xiaomi.bokeh.triggerFallback
+xiaomi.bokeh.fallback
+xiaomi.ai.segment.enabled
+xiaomi.ai.asd.sceneDetected
+xiaomi.FakeSat.enabled
+xiaomi.ai.asd.asdExifInfo
+xiaomi.faceAnalyzeResult.result
+xiaomi.fd.mifdbeautyparam
+xiaomi.fd.mifdbeautydata
+xiaomi.beauty.beautyMode
+xiaomi.beauty.beautyLevelApplied
+xiaomi.beauty.availableBeautyLevel
+xiaomi.beauty.algoVersion
+xiaomi.beauty.skinColorRatio
+xiaomi.beauty.slimFaceRatio
+xiaomi.beauty.skinSmoothRatio
+xiaomi.beauty.enlargeEyeRatio
+xiaomi.beauty.whitenRatio
+xiaomi.beauty.stereoPerceptionRatio
+xiaomi.beauty.eyeBrowDyeRatio
+xiaomi.beauty.bodySlimCnt
+xiaomi.camera.awb.cct
+xiaomi.snapshot.front.ScreenLighting.enabled
+xiaomi.mfnr.enabled
+xiaomi.hht.enabled
+xiaomi.swmf.enabled
+xiaomi.superResolution.enabled
+xiaomi.superResolution.cropRegion
+xiaomi.superResolution.cropRegionMtk
+xiaomi.sensorSize.size
+xiaomi.flip.enabled
+xiaomi.device.orientation
+xiaomi.MacroMode.enabled
+xiaomi.remosaic.enabled
+xiaomi.video.recordControl
+xiaomi.ai.asd.enabled
+xiaomi.ai.add.enabled
+xiaomi.asd.enabled
+xiaomi.ai.misd.enabled
+xiaomi.ai.misd.MiAlgoAsdVersion
+xiaomi.ai.add.lensDirtyDetected
+xiaomi.ai.asd.sceneApplied
+xiaomi.ai.asd.availableSceneMode
+xiaomi.ai.asd.period
+xiaomi.memory.shrinkMode
+xiaomi.pro.video.movie.enabled
+xiaomi.videofilter.filterApplied
+xiaomi.colorenhancement.enabled
+xiaomi.watermark.typeApplied
+xiaomi.watermark.time
+xiaomi.watermark.custom
+xiaomi.histogram.stats
+xiaomi.mimovie.enabled
+xiaomi.supernight.raw.enabled
+xiaomi.hdr.hdrChecker.status
+xiaomi.pro.video.log.enabled
+xiaomi.pro.video.histogram.stats.enabled
+xiaomi.hdr.hdrMode
+xiaomi.hdr.hdrChecker.MetaData
+xiaomi.quickview.timestamp
+xiaomi.quickview.firstnum.timestamp
+xiaomi.thermal.thermalResult
+xiaomi.thermal.AlgoDisableMask
+xiaomi.ai.misd.SuperNightCaptureExpTime
+xiaomi.anc.superNight.3adata
+xiaomi.anc.superNight.lscdata
+xiaomi.insensorzoom.enabled
+xiaomi.super.night.mode
+xiaomi.super.night.target
+xiaomi.thermal.thermalLevel
+xiaomi.app.module
+xiaomi.supernight.capture.processRaw.enable
+xiaomi.high.iso.exposure
+xiaomi.hdr.hdrFrameReq
+xiaomi.ambilight.mode
+xiaomi.panorama.p2s.enabled
+xiaomi.mivi.supernight.mode
+com.xiaomi.multicamera.InputMetadataBokeh
+com.xiaomi.multicamerainfo.MultiCameraIdRole
+com.xiaomi.statsconfigs.AecInfo
+com.xiaomi.beauty.availableOptions
+com.xiaomi.beauty.optionconfig.supported
+com.xiaomi.camera.supportedfeatures.removeNevus
+com.xiaomi.liveshot.enabled
+com.xiaomi.camera.supportedfeatures.videoBeauty
+com.xiaomi.camera.supportedfeatures.videofilter
+com.xiaomi.dummyluxmeter.value
+com.xiaomi.camera.supportedfeatures.beautyVersion
+com.xiaomi.qcfa.supported
+com.xiaomi.camera.realSquare.supported
+com.xiaomi.camera.supportedfeatures.insensorzoom
+com.xiaomi.mfnr.anchorTimeStamp
+com.xiaomi.camera.supportedfeatures.superVideoFilterVersion
+com.xiaomi.sessionparams.MiStreamUsecase
+com.xiaomi.subdev.runin.enable
+com.xiaomi.subdev.runin.result
+com.xiaomi.sessionparams.MiStreamUsecase
+
+
+Result keys:
+
+android.blackLevel.lock
+android.colorCorrection.aberrationMode
+android.colorCorrection.gains
+android.colorCorrection.mode
+android.colorCorrection.transform
+android.control.aeAntibandingMode
+android.control.aeExposureCompensation
+android.control.aeLock
+android.control.aeMode
+android.control.aePrecaptureTrigger
+android.control.aeRegions
+android.control.aeState
+android.control.aeTargetFpsRange
+android.control.afMode
+android.control.afRegions
+android.control.afState
+android.control.afTrigger
+android.control.awbLock
+android.control.awbMode
+android.control.awbRegions
+android.control.awbState
+android.control.captureIntent
+android.control.effectMode
+android.control.enableZsl
+android.control.mode
+android.control.postRawSensitivityBoost
+android.control.sceneMode
+android.control.videoStabilizationMode
+android.control.zoomRatio
+android.edge.mode
+android.flash.mode
+android.flash.state
+android.hotPixel.mode
+android.jpeg.gpsLocation
+android.jpeg.orientation
+android.jpeg.quality
+android.jpeg.thumbnailQuality
+android.jpeg.thumbnailSize
+android.lens.aperture
+android.lens.distortion
+android.lens.filterDensity
+android.lens.focalLength
+android.lens.focusDistance
+android.lens.focusRange
+android.lens.intrinsicCalibration
+android.lens.opticalStabilizationMode
+android.lens.poseRotation
+android.lens.poseTranslation
+android.lens.state
+android.noiseReduction.mode
+android.request.pipelineDepth
+android.scaler.cropRegion
+android.sensor.exposureTime
+android.sensor.frameDuration
+android.sensor.greenSplit
+android.sensor.neutralColorPoint
+android.sensor.noiseProfile
+android.sensor.sensitivity
+android.sensor.testPatternData
+android.sensor.testPatternMode
+android.sensor.timestamp
+android.shading.mode
+android.statistics.faces
+android.statistics.faceDetectMode
+android.statistics.hotPixelMap
+android.statistics.hotPixelMapMode
+android.statistics.lensIntrinsicsSamples
+android.statistics.lensShadingCorrectionMap
+android.statistics.lensShadingMapMode
+android.statistics.oisSamples
+android.statistics.sceneFlicker
+android.tonemap.curve
+android.tonemap.mode
+com.mediatek.facefeature.asdmode
+com.mediatek.facefeature.asdresult
+com.mediatek.facefeature.forceface3a
+com.mediatek.facefeature.additionalresult
+com.mediatek.nrfeature.3dnrmode
+com.mediatek.hdrfeature.hdrDetectionResult
+com.mediatek.hdrfeature.vhdrResult
+com.mediatek.mfnrfeature.mfbmode
+com.mediatek.mfnrfeature.mfbresult
+com.mediatek.mfnrfeature.aismode
+com.mediatek.mfnrfeature.aisresult
+com.mediatek.mfnrfeature.goldenindex
+com.mediatek.3afeature.aeroi
+com.mediatek.3afeature.afroi
+com.mediatek.3afeature.awbroi
+com.mediatek.3afeature.aeAvailableMetering
+com.mediatek.3afeature.aeAverageBrightness
+com.mediatek.3afeature.aeCaptureSelectionShutter
+com.mediatek.3afeature.aeCaptureSelectionISO
+com.mediatek.3afeature.awbAvailableRange
+com.mediatek.3afeature.awbCct
+com.mediatek.3afeature.aeSensorGain
+com.mediatek.3afeature.aeIspGain
+com.mediatek.3afeature.aeLuxIndex
+com.mediatek.3afeature.aishutExistMotion
+com.mediatek.3afeature.aishutExposuretime
+com.mediatek.3afeature.aishutISO
+com.mediatek.streamingfeature.recordState
+com.mediatek.control.capture.next.ready
+com.mediatek.control.capture.zsl.mode
+com.mediatek.control.capture.hintForRawReprocess
+com.mediatek.control.capture.hintForIspTuning
+com.mediatek.control.capture.ispTuningRequest
+com.mediatek.control.capture.ispTuningDataRaw
+com.mediatek.control.capture.ispTuningDataYuv
+com.mediatek.control.capture.singleYuvNr.mode
+com.mediatek.control.capture.inSensorZoom.mode
+com.mediatek.control.capture.raw10.convertfmt
+com.mediatek.bgservicefeature.imagereaderid
+com.mediatek.flashfeature.calibration.result
+com.mediatek.flashfeature.calibration.state
+com.mediatek.flashfeature.customizedResult
+com.mediatek.smvrfeature.smvrResult
+com.mediatek.aovservicefeature.aovMode
+com.mediatek.aovservicefeature.pipelineConfig
+xiaomi.parallel.enabled
+xiaomi.parallel.path
+xiaomi.hdr.enabled
+xiaomi.capabilities.idcgSupported
+xiaomi.mivi.supernight.mode
+xiaomi.mivi.algo.disable
+xiaomi.hdr.hdrDetected
+xiaomi.ai.misd.NonSemanticScene
+xiaomi.hdr.hdrChecker.adrc
+xiaomi.hdr.hdrChecker
+xiaomi.distortion.ultraWideDistortionLevel
+xiaomi.distortion.distortionLevelApplied
+xiaomi.distortion.distortioFpcData
+xiaomi.multiframe.inputNum
+xiaomi.bokeh.fNumberApplied
+xiaomi.portrait.lighting
+xiaomi.bokeh.triggerFallback
+xiaomi.bokeh.fallback
+xiaomi.ai.segment.enabled
+xiaomi.ai.asd.sceneDetected
+xiaomi.FakeSat.enabled
+xiaomi.ai.asd.asdExifInfo
+xiaomi.faceAnalyzeResult.result
+xiaomi.beauty.bodySlimCnt
+xiaomi.camera.awb.colorTemperature
+xiaomi.superResolution.enabled
+xiaomi.superResolution.cropRegion
+xiaomi.superResolution.cropRegionMtk
+xiaomi.superResolution.shift
+xiaomi.sensorSize.size
+xiaomi.flip.enabled
+xiaomi.device.orientation
+xiaomi.remosaic.detected
+xiaomi.ai.asd.enabled
+xiaomi.ai.add.enabled
+xiaomi.asd.enabled
+xiaomi.ai.misd.enabled
+xiaomi.ai.misd.MiAlgoAsdVersion
+xiaomi.ai.add.lensDirtyDetected
+xiaomi.ai.asd.sceneApplied
+xiaomi.ai.asd.availableSceneMode
+xiaomi.platform.ae.info
+xiaomi.ai.asd.period
+xiaomi.pro.video.movie.enabled
+xiaomi.videofilter.filterApplied
+xiaomi.histogram.stats
+xiaomi.mimovie.enabled
+xiaomi.supernight.checker
+xiaomi.smoothTransition.masterCameraId
+xiaomi.hdr.hdrMode
+xiaomi.hdr.hdrChecker.MetaData
+xiaomi.quickview.timestamp
+xiaomi.quickview.firstnum.timestamp
+xiaomi.thermal.thermalResult
+xiaomi.thermal.AlgoDisableMask
+xiaomi.ai.misd.SuperNightCaptureExpTime
+xiaomi.anc.superNight.3adata
+xiaomi.anc.superNight.lscdata
+xiaomi.insensorzoom.enabled
+xiaomi.super.night.mode
+xiaomi.super.night.target
+xiaomi.super.night.exposure
+xiaomi.thermal.thermalLevel
+xiaomi.supernight.capture.processRaw.enable
+xiaomi.high.iso.exposure
+xiaomi.ambilight.mode
+xiaomi.panorama.p2s.enabled
+xiaomi.mivi.supernight.mode
+com.xiaomi.multicamera.InputMetadataBokeh
+com.xiaomi.multicamerainfo.MultiCameraIdRole
+com.xiaomi.sensorbps.gain
+com.xiaomi.statsconfigs.AecInfo
+com.xiaomi.statsconfigs.AecLux
+com.xiaomi.qcfa.supported
+com.xiaomi.camera.supportedfeatures.insensorzoom
+com.xiaomi.mfnr.anchorTimeStamp
+com.xiaomi.subdev.runin.enable
+com.xiaomi.subdev.runin.result
+
+
+------------ Camera 1------------
+
+Facing: LENS_FACING_FRONT
+
+deviceLevel = INFO_SUPPORTED_HARDWARE_LEVEL_3
+
+Available capabilities: [BACKWARD_COMPATIBLE, MANUAL_SENSOR, MANUAL_POST_PROCESSING, READ_SENSOR_SETTINGS, RAW, BURST_CAPTURE, YUV_REPROCESSING]
+
+Output formats: [RAW_SENSOR, JPEG, PRIVATE, YUV_420_888, YV12, HEIC]
+
+RAW_SENSOR sizes: 
+[2592x1944@(50.000, 33.3)]
+
+JPEG sizes: 
+[2592x1944@(50.000, 33.3), 2592x1458@(50.000, 33.3), 2592x1168@(50.000, 33.3), 2560x1920@(33.333, 33.3), 2460x1080@(33.333, 33.3), 2400x1080@(33.333, 33.3), 1944x1944@(50.000, 33.3), 1920x1440@(33.333, 33.3), 1920x1088@(33.333, 33.3), 1920x1080@(33.333, 33.3), 1600x720@(33.333, 33.3), 1560x720@(33.333, 33.3), 1520x720@(33.333, 33.3), 1440x1088@(33.333, 33.3), 1440x1080@(33.333, 33.3), 1440x720@(33.333, 33.3), 1280x960@(33.333, 33.3), 1280x720@(33.333, 33.3), 1080x1080@(33.333, 33.3), 1080x720@(33.333, 33.3), 960x720@(33.333, 33.3), 720x720@(33.333, 33.3), 640x480@(33.333, 33.3), 320x240@(33.333, 33.3), 176x144@(33.333, 33.3)]
+
+PRIVATE sizes: 
+[2592x1944@(50.000, 0.0), 2592x1458@(50.000, 0.0), 2592x1168@(50.000, 0.0), 2560x1920@(33.333, 0.0), 2560x1440@(33.333, 0.0), 2460x1080@(33.333, 0.0), 2400x1080@(33.333, 0.0), 1944x1944@(50.000, 0.0), 1920x1440@(33.333, 0.0), 1920x1088@(33.333, 0.0), 1920x1080@(33.333, 0.0), 1600x720@(33.333, 0.0), 1560x720@(33.333, 0.0), 1520x720@(33.333, 0.0), 1440x1088@(33.333, 0.0), 1440x1080@(33.333, 0.0), 1440x720@(33.333, 0.0), 1280x960@(33.333, 0.0), 1280x720@(33.333, 0.0), 1080x1080@(33.333, 0.0), 1080x720@(33.333, 0.0), 960x720@(33.333, 0.0), 720x720@(33.333, 0.0), 720x480@(33.333, 0.0), 640x480@(33.333, 0.0), 640x360@(33.333, 0.0), 352x288@(33.333, 0.0), 320x240@(33.333, 0.0), 192x144@(33.333, 0.0), 192x108@(33.333, 0.0), 176x144@(33.333, 0.0), 160x96@(33.333, 0.0)]
+
+YUV_420_888 sizes: 
+[2592x1944@(50.000, 0.0), 2592x1458@(50.000, 0.0), 2592x1168@(50.000, 0.0), 2560x1920@(33.333, 0.0), 2560x1440@(33.333, 0.0), 2460x1080@(33.333, 0.0), 2400x1080@(33.333, 0.0), 1944x1944@(50.000, 0.0), 1920x1440@(33.333, 0.0), 1920x1088@(33.333, 0.0), 1920x1080@(33.333, 0.0), 1600x720@(33.333, 0.0), 1560x720@(33.333, 0.0), 1520x720@(33.333, 0.0), 1440x1088@(33.333, 0.0), 1440x1080@(33.333, 0.0), 1440x720@(33.333, 0.0), 1280x960@(33.333, 0.0), 1280x720@(33.333, 0.0), 1080x1080@(33.333, 0.0), 1080x720@(33.333, 0.0), 960x720@(33.333, 0.0), 720x720@(33.333, 0.0), 720x480@(33.333, 0.0), 640x480@(33.333, 0.0), 640x360@(33.333, 0.0), 352x288@(33.333, 0.0), 320x240@(33.333, 0.0), 192x144@(33.333, 0.0), 192x108@(33.333, 0.0), 176x144@(33.333, 0.0), 160x96@(33.333, 0.0)]
+
+YV12 sizes: 
+[2592x1944@(50.000, 0.0), 2592x1458@(50.000, 0.0), 2592x1168@(50.000, 0.0), 2560x1920@(33.333, 0.0), 2560x1440@(33.333, 0.0), 2460x1080@(33.333, 0.0), 2400x1080@(33.333, 0.0), 1944x1944@(50.000, 0.0), 1920x1440@(33.333, 0.0), 1920x1088@(33.333, 0.0), 1920x1080@(33.333, 0.0), 1600x720@(33.333, 0.0), 1560x720@(33.333, 0.0), 1520x720@(33.333, 0.0), 1440x1088@(33.333, 0.0), 1440x1080@(33.333, 0.0), 1440x720@(33.333, 0.0), 1280x960@(33.333, 0.0), 1280x720@(33.333, 0.0), 1080x1080@(33.333, 0.0), 1080x720@(33.333, 0.0), 960x720@(33.333, 0.0), 720x720@(33.333, 0.0), 720x480@(33.333, 0.0), 640x480@(33.333, 0.0), 640x360@(33.333, 0.0), 352x288@(33.333, 0.0), 320x240@(33.333, 0.0), 192x144@(33.333, 0.0), 192x108@(33.333, 0.0), 176x144@(33.333, 0.0), 160x96@(33.333, 0.0)]
+
+HEIC sizes: 
+[192x108@(33.333, 1.3), 160x96@(33.333, 1.0), 2592x1944@(50.000, 34.7), 2592x1458@(50.000, 26.0), 2592x1168@(50.000, 20.9), 2560x1920@(33.333, 33.9), 2560x1440@(33.333, 25.4), 2460x1080@(33.333, 18.3), 2400x1080@(33.333, 17.9), 1944x1944@(50.000, 26.0), 1920x1440@(33.333, 19.0), 1920x1088@(33.333, 14.4), 1920x1080@(33.333, 14.3), 1600x720@(33.333, 15.2), 1560x720@(33.333, 14.9), 1520x720@(33.333, 14.5), 1440x1088@(33.333, 10.8), 1440x1080@(33.333, 10.7), 1440x720@(33.333, 13.7), 1280x960@(33.333, 16.3), 1280x720@(33.333, 12.2), 1080x1080@(33.333, 15.4), 1080x720@(33.333, 10.3), 960x720@(33.333, 9.1), 720x720@(33.333, 12.5), 720x480@(33.333, 8.3), 640x480@(33.333, 7.4), 640x360@(33.333, 5.6), 352x288@(33.333, 6.4), 320x240@(33.333, 4.9), 192x144@(33.333, 1.7), 176x144@(33.333, 1.6)]
+
+ImageReader sizes: 
+[2592x1944@(50.000, 0.0), 2592x1458@(50.000, 0.0), 2592x1168@(50.000, 0.0), 2560x1920@(33.333, 0.0), 2560x1440@(33.333, 0.0), 2460x1080@(33.333, 0.0), 2400x1080@(33.333, 0.0), 1944x1944@(50.000, 0.0), 1920x1440@(33.333, 0.0), 1920x1088@(33.333, 0.0), 1920x1080@(33.333, 0.0), 1600x720@(33.333, 0.0), 1560x720@(33.333, 0.0), 1520x720@(33.333, 0.0), 1440x1088@(33.333, 0.0), 1440x1080@(33.333, 0.0), 1440x720@(33.333, 0.0), 1280x960@(33.333, 0.0), 1280x720@(33.333, 0.0), 1080x1080@(33.333, 0.0), 1080x720@(33.333, 0.0), 960x720@(33.333, 0.0), 720x720@(33.333, 0.0), 720x480@(33.333, 0.0), 640x480@(33.333, 0.0), 640x360@(33.333, 0.0), 352x288@(33.333, 0.0), 320x240@(33.333, 0.0), 192x144@(33.333, 0.0), 192x108@(33.333, 0.0), 176x144@(33.333, 0.0), 160x96@(33.333, 0.0)]
+
+SurfaceTexture sizes: 
+[2592x1944@(50.000, 0.0), 2592x1458@(50.000, 0.0), 2592x1168@(50.000, 0.0), 2560x1920@(33.333, 0.0), 2560x1440@(33.333, 0.0), 2460x1080@(33.333, 0.0), 2400x1080@(33.333, 0.0), 1944x1944@(50.000, 0.0), 1920x1440@(33.333, 0.0), 1920x1088@(33.333, 0.0), 1920x1080@(33.333, 0.0), 1600x720@(33.333, 0.0), 1560x720@(33.333, 0.0), 1520x720@(33.333, 0.0), 1440x1088@(33.333, 0.0), 1440x1080@(33.333, 0.0), 1440x720@(33.333, 0.0), 1280x960@(33.333, 0.0), 1280x720@(33.333, 0.0), 1080x1080@(33.333, 0.0), 1080x720@(33.333, 0.0), 960x720@(33.333, 0.0), 720x720@(33.333, 0.0), 720x480@(33.333, 0.0), 640x480@(33.333, 0.0), 640x360@(33.333, 0.0), 352x288@(33.333, 0.0), 320x240@(33.333, 0.0), 192x144@(33.333, 0.0), 192x108@(33.333, 0.0), 176x144@(33.333, 0.0), 160x96@(33.333, 0.0)]
+
+Allocation sizes: 
+[2592x1944@(50.000, 0.0), 2592x1458@(50.000, 0.0), 2592x1168@(50.000, 0.0), 2560x1920@(33.333, 0.0), 2560x1440@(33.333, 0.0), 2460x1080@(33.333, 0.0), 2400x1080@(33.333, 0.0), 1944x1944@(50.000, 0.0), 1920x1440@(33.333, 0.0), 1920x1088@(33.333, 0.0), 1920x1080@(33.333, 0.0), 1600x720@(33.333, 0.0), 1560x720@(33.333, 0.0), 1520x720@(33.333, 0.0), 1440x1088@(33.333, 0.0), 1440x1080@(33.333, 0.0), 1440x720@(33.333, 0.0), 1280x960@(33.333, 0.0), 1280x720@(33.333, 0.0), 1080x1080@(33.333, 0.0), 1080x720@(33.333, 0.0), 960x720@(33.333, 0.0), 720x720@(33.333, 0.0), 720x480@(33.333, 0.0), 640x480@(33.333, 0.0), 640x360@(33.333, 0.0), 352x288@(33.333, 0.0), 320x240@(33.333, 0.0), 192x144@(33.333, 0.0), 192x108@(33.333, 0.0), 176x144@(33.333, 0.0), 160x96@(33.333, 0.0)]
+
+MediaCodec sizes: 
+[2592x1944@(50.000, 0.0), 2592x1458@(50.000, 0.0), 2592x1168@(50.000, 0.0), 2560x1920@(33.333, 0.0), 2560x1440@(33.333, 0.0), 2460x1080@(33.333, 0.0), 2400x1080@(33.333, 0.0), 1944x1944@(50.000, 0.0), 1920x1440@(33.333, 0.0), 1920x1088@(33.333, 0.0), 1920x1080@(33.333, 0.0), 1600x720@(33.333, 0.0), 1560x720@(33.333, 0.0), 1520x720@(33.333, 0.0), 1440x1088@(33.333, 0.0), 1440x1080@(33.333, 0.0), 1440x720@(33.333, 0.0), 1280x960@(33.333, 0.0), 1280x720@(33.333, 0.0), 1080x1080@(33.333, 0.0), 1080x720@(33.333, 0.0), 960x720@(33.333, 0.0), 720x720@(33.333, 0.0), 720x480@(33.333, 0.0), 640x480@(33.333, 0.0), 640x360@(33.333, 0.0), 352x288@(33.333, 0.0), 320x240@(33.333, 0.0), 192x144@(33.333, 0.0), 192x108@(33.333, 0.0), 176x144@(33.333, 0.0), 160x96@(33.333, 0.0)]
+
+MediaRecorder sizes: 
+[2592x1944@(50.000, 0.0), 2592x1458@(50.000, 0.0), 2592x1168@(50.000, 0.0), 2560x1920@(33.333, 0.0), 2560x1440@(33.333, 0.0), 2460x1080@(33.333, 0.0), 2400x1080@(33.333, 0.0), 1944x1944@(50.000, 0.0), 1920x1440@(33.333, 0.0), 1920x1088@(33.333, 0.0), 1920x1080@(33.333, 0.0), 1600x720@(33.333, 0.0), 1560x720@(33.333, 0.0), 1520x720@(33.333, 0.0), 1440x1088@(33.333, 0.0), 1440x1080@(33.333, 0.0), 1440x720@(33.333, 0.0), 1280x960@(33.333, 0.0), 1280x720@(33.333, 0.0), 1080x1080@(33.333, 0.0), 1080x720@(33.333, 0.0), 960x720@(33.333, 0.0), 720x720@(33.333, 0.0), 720x480@(33.333, 0.0), 640x480@(33.333, 0.0), 640x360@(33.333, 0.0), 352x288@(33.333, 0.0), 320x240@(33.333, 0.0), 192x144@(33.333, 0.0), 192x108@(33.333, 0.0), 176x144@(33.333, 0.0), 160x96@(33.333, 0.0)]
+
+High Speed sizes: 
+[1280x720 @([[30, 120], [120, 120]])]
+
+Camera characteristics:
+
+android.colorCorrection.availableAberrationModes:  [0]
+android.control.aeAvailableAntibandingModes:  [0, 1, 2, 3]
+android.control.aeAvailableModes:  [0, 1, 5]
+android.control.aeAvailableTargetFpsRanges:  [[10, 10], [15, 15], [15, 20], [20, 20], [10, 30], [30, 30]]
+android.control.aeCompensationRange:  [-24, 24]
+android.control.aeCompensationStep:  1/6
+android.control.aeLockAvailable:  true
+android.control.afAvailableModes:  [0]
+android.control.availableEffects:  [0]
+android.control.availableModes:  [0, 1, 2, 3]
+android.control.availableSceneModes:  [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18]
+android.control.availableVideoStabilizationModes:  [0, 1]
+android.control.awbAvailableModes:  [0, 1, 2, 3, 4, 5, 6, 7, 8]
+android.control.awbLockAvailable:  true
+android.control.maxRegionsAe:  1
+android.control.maxRegionsAf:  0
+android.control.maxRegionsAwb:  1
+android.control.postRawSensitivityBoostRange:  [100, 100]
+android.control.zoomRatioRange:  [1.0, 10.0]
+android.edge.availableEdgeModes:  [0, 1, 2, 3]
+android.flash.info.available:  false
+android.hotPixel.availableHotPixelModes:  [0, 1, 2]
+android.info.supportedHardwareLevel:  3
+android.jpeg.availableThumbnailSizes:  [0x0, 160x96, 192x108, 256x144, 256x192]
+android.lens.facing:  0
+android.lens.info.availableApertures:  [2.2]
+android.lens.info.availableFilterDensities:  [0.0]
+android.lens.info.availableFocalLengths:  [2.23]
+android.lens.info.availableOpticalStabilization:  [0]
+android.lens.info.focusDistanceCalibration:  0
+android.lens.info.hyperfocalDistance:  0.33333334
+android.lens.info.minimumFocusDistance:  0.0
+android.noiseReduction.availableNoiseReductionModes:  [0, 1, 2, 3, 4]
+android.reprocess.maxCaptureStall:  3
+android.request.availableCapabilities:  [0, 1, 2, 5, 3, 6, 7]
+android.request.maxNumInputStreams:  1
+android.request.maxNumOutputProc:  3
+android.request.maxNumOutputProcStalling:  1
+android.request.maxNumOutputRaw:  1
+android.request.partialResultCount:  10
+android.request.pipelineMaxDepth:  8
+android.scaler.availableMaxDigitalZoom:  10.0
+android.scaler.croppingType:  0
+android.scaler.mandatoryStreamCombinations:  [android.hardware.camera2.params.MandatoryStreamCombination@357f1667, android.hardware.camera2.params.MandatoryStreamCombination@7c6b9695, android.hardware.camera2.params.MandatoryStreamCombination@9f9c70d6, android.hardware.camera2.params.MandatoryStreamCombination@b1e11bea, android.hardware.camera2.params.MandatoryStreamCombination@a0d68777, android.hardware.camera2.params.MandatoryStreamCombination@27562ee9, android.hardware.camera2.params.MandatoryStreamCombination@8716d847, android.hardware.camera2.params.MandatoryStreamCombination@c72b04ef, android.hardware.camera2.params.MandatoryStreamCombination@d482a882, android.hardware.camera2.params.MandatoryStreamCombination@f86ef773, android.hardware.camera2.params.MandatoryStreamCombination@baf596a3, android.hardware.camera2.params.MandatoryStreamCombination@3d2a2c92, android.hardware.camera2.params.MandatoryStreamCombination@85b869cf, android.hardware.camera2.params.MandatoryStreamCombination@6c427d46, android.hardware.camera2.params.MandatoryStreamCombination@9860165b, android.hardware.camera2.params.MandatoryStreamCombination@1e0be696, android.hardware.camera2.params.MandatoryStreamCombination@ac6fb0f3, android.hardware.camera2.params.MandatoryStreamCombination@b6feae16, android.hardware.camera2.params.MandatoryStreamCombination@859ac792, android.hardware.camera2.params.MandatoryStreamCombination@470b90ab, android.hardware.camera2.params.MandatoryStreamCombination@b3900845, android.hardware.camera2.params.MandatoryStreamCombination@56a51feb, android.hardware.camera2.params.MandatoryStreamCombination@77fc48d2, android.hardware.camera2.params.MandatoryStreamCombination@ae099797, android.hardware.camera2.params.MandatoryStreamCombination@982c96e2, android.hardware.camera2.params.MandatoryStreamCombination@270f81b7, android.hardware.camera2.params.MandatoryStreamCombination@31f835a9, android.hardware.camera2.params.MandatoryStreamCombination@465dc736, android.hardware.camera2.params.MandatoryStreamCombination@5df584f7, android.hardware.camera2.params.MandatoryStreamCombination@a9a1406e, android.hardware.camera2.params.MandatoryStreamCombination@19f83f61, android.hardware.camera2.params.MandatoryStreamCombination@83fe2712, android.hardware.camera2.params.MandatoryStreamCombination@7b814baf, android.hardware.camera2.params.MandatoryStreamCombination@361fd22e, android.hardware.camera2.params.MandatoryStreamCombination@b9e376b0, android.hardware.camera2.params.MandatoryStreamCombination@cf929499, android.hardware.camera2.params.MandatoryStreamCombination@b9597911, android.hardware.camera2.params.MandatoryStreamCombination@842555f6, android.hardware.camera2.params.MandatoryStreamCombination@7e4e4822, android.hardware.camera2.params.MandatoryStreamCombination@55e41ecf, android.hardware.camera2.params.MandatoryStreamCombination@2d90b037, android.hardware.camera2.params.MandatoryStreamCombination@e0525c64, android.hardware.camera2.params.MandatoryStreamCombination@56cd30e1, android.hardware.camera2.params.MandatoryStreamCombination@2f32f409, android.hardware.camera2.params.MandatoryStreamCombination@93b247e1, android.hardware.camera2.params.MandatoryStreamCombination@edf2e39a, android.hardware.camera2.params.MandatoryStreamCombination@e68f28a0, android.hardware.camera2.params.MandatoryStreamCombination@5e931155]
+android.scaler.streamConfigurationMap:  StreamConfiguration(Outputs([w:2592, h:1944, format:RAW_SENSOR(32), min_duration:50000000, stall:33333333], [w:2592, h:1944, format:JPEG(256), min_duration:50000000, stall:33333333], [w:2592, h:1458, format:JPEG(256), min_duration:50000000, stall:33333333], [w:2592, h:1168, format:JPEG(256), min_duration:50000000, stall:33333333], [w:2560, h:1920, format:JPEG(256), min_duration:33333333, stall:33333333], [w:2460, h:1080, format:JPEG(256), min_duration:33333333, stall:33333333], [w:2400, h:1080, format:JPEG(256), min_duration:33333333, stall:33333333], [w:1944, h:1944, format:JPEG(256), min_duration:50000000, stall:33333333], [w:1920, h:1440, format:JPEG(256), min_duration:33333333, stall:33333333], [w:1920, h:1088, format:JPEG(256), min_duration:33333333, stall:33333333], [w:1920, h:1080, format:JPEG(256), min_duration:33333333, stall:33333333], [w:1600, h:720, format:JPEG(256), min_duration:33333333, stall:33333333], [w:1560, h:720, format:JPEG(256), min_duration:33333333, stall:33333333], [w:1520, h:720, format:JPEG(256), min_duration:33333333, stall:33333333], [w:1440, h:1088, format:JPEG(256), min_duration:33333333, stall:33333333], [w:1440, h:1080, format:JPEG(256), min_duration:33333333, stall:33333333], [w:1440, h:720, format:JPEG(256), min_duration:33333333, stall:33333333], [w:1280, h:960, format:JPEG(256), min_duration:33333333, stall:33333333], [w:1280, h:720, format:JPEG(256), min_duration:33333333, stall:33333333], [w:1080, h:1080, format:JPEG(256), min_duration:33333333, stall:33333333], [w:1080, h:720, format:JPEG(256), min_duration:33333333, stall:33333333], [w:960, h:720, format:JPEG(256), min_duration:33333333, stall:33333333], [w:720, h:720, format:JPEG(256), min_duration:33333333, stall:33333333], [w:640, h:480, format:JPEG(256), min_duration:33333333, stall:33333333], [w:320, h:240, format:JPEG(256), min_duration:33333333, stall:33333333], [w:176, h:144, format:JPEG(256), min_duration:33333333, stall:33333333], [w:2592, h:1944, format:PRIVATE(34), min_duration:50000000, stall:0], [w:2592, h:1458, format:PRIVATE(34), min_duration:50000000, stall:0], [w:2592, h:1168, format:PRIVATE(34), min_duration:50000000, stall:0], [w:2560, h:1920, format:PRIVATE(34), min_duration:33333333, stall:0], [w:2560, h:1440, format:PRIVATE(34), min_duration:33333333, stall:0], [w:2460, h:1080, format:PRIVATE(34), min_duration:33333333, stall:0], [w:2400, h:1080, format:PRIVATE(34), min_duration:33333333, stall:0], [w:1944, h:1944, format:PRIVATE(34), min_duration:50000000, stall:0], [w:1920, h:1440, format:PRIVATE(34), min_duration:33333333, stall:0], [w:1920, h:1088, format:PRIVATE(34), min_duration:33333333, stall:0], [w:1920, h:1080, format:PRIVATE(34), min_duration:33333333, stall:0], [w:1600, h:720, format:PRIVATE(34), min_duration:33333333, stall:0], [w:1560, h:720, format:PRIVATE(34), min_duration:33333333, stall:0], [w:1520, h:720, format:PRIVATE(34), min_duration:33333333, stall:0], [w:1440, h:1088, format:PRIVATE(34), min_duration:33333333, stall:0], [w:1440, h:1080, format:PRIVATE(34), min_duration:33333333, stall:0], [w:1440, h:720, format:PRIVATE(34), min_duration:33333333, stall:0], [w:1280, h:960, format:PRIVATE(34), min_duration:33333333, stall:0], [w:1280, h:720, format:PRIVATE(34), min_duration:33333333, stall:0], [w:1080, h:1080, format:PRIVATE(34), min_duration:33333333, stall:0], [w:1080, h:720, format:PRIVATE(34), min_duration:33333333, stall:0], [w:960, h:720, format:PRIVATE(34), min_duration:33333333, stall:0], [w:720, h:720, format:PRIVATE(34), min_duration:33333333, stall:0], [w:720, h:480, format:PRIVATE(34), min_duration:33333333, stall:0], [w:640, h:480, format:PRIVATE(34), min_duration:33333333, stall:0], [w:640, h:360, format:PRIVATE(34), min_duration:33333333, stall:0], [w:352, h:288, format:PRIVATE(34), min_duration:33333333, stall:0], [w:320, h:240, format:PRIVATE(34), min_duration:33333333, stall:0], [w:192, h:144, format:PRIVATE(34), min_duration:33333333, stall:0], [w:192, h:108, format:PRIVATE(34), min_duration:33333333, stall:0], [w:176, h:144, format:PRIVATE(34), min_duration:33333333, stall:0], [w:160, h:96, format:PRIVATE(34), min_duration:33333333, stall:0], [w:2592, h:1944, format:YUV_420_888(35), min_duration:50000000, stall:0], [w:2592, h:1458, format:YUV_420_888(35), min_duration:50000000, stall:0], [w:2592, h:1168, format:YUV_420_888(35), min_duration:50000000, stall:0], [w:2560, h:1920, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:2560, h:1440, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:2460, h:1080, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:2400, h:1080, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:1944, h:1944, format:YUV_420_888(35), min_duration:50000000, stall:0], [w:1920, h:1440, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:1920, h:1088, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:1920, h:1080, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:1600, h:720, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:1560, h:720, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:1520, h:720, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:1440, h:1088, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:1440, h:1080, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:1440, h:720, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:1280, h:960, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:1280, h:720, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:1080, h:1080, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:1080, h:720, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:960, h:720, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:720, h:720, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:720, h:480, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:640, h:480, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:640, h:360, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:352, h:288, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:320, h:240, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:192, h:144, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:192, h:108, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:176, h:144, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:160, h:96, format:YUV_420_888(35), min_duration:33333333, stall:0], [w:2592, h:1944, format:YV12(842094169), min_duration:50000000, stall:0], [w:2592, h:1458, format:YV12(842094169), min_duration:50000000, stall:0], [w:2592, h:1168, format:YV12(842094169), min_duration:50000000, stall:0], [w:2560, h:1920, format:YV12(842094169), min_duration:33333333, stall:0], [w:2560, h:1440, format:YV12(842094169), min_duration:33333333, stall:0], [w:2460, h:1080, format:YV12(842094169), min_duration:33333333, stall:0], [w:2400, h:1080, format:YV12(842094169), min_duration:33333333, stall:0], [w:1944, h:1944, format:YV12(842094169), min_duration:50000000, stall:0], [w:1920, h:1440, format:YV12(842094169), min_duration:33333333, stall:0], [w:1920, h:1088, format:YV12(842094169), min_duration:33333333, stall:0], [w:1920, h:1080, format:YV12(842094169), min_duration:33333333, stall:0], [w:1600, h:720, format:YV12(842094169), min_duration:33333333, stall:0], [w:1560, h:720, format:YV12(842094169), min_duration:33333333, stall:0], [w:1520, h:720, format:YV12(842094169), min_duration:33333333, stall:0], [w:1440, h:1088, format:YV12(842094169), min_duration:33333333, stall:0], [w:1440, h:1080, format:YV12(842094169), min_duration:33333333, stall:0], [w:1440, h:720, format:YV12(842094169), min_duration:33333333, stall:0], [w:1280, h:960, format:YV12(842094169), min_duration:33333333, stall:0], [w:1280, h:720, format:YV12(842094169), min_duration:33333333, stall:0], [w:1080, h:1080, format:YV12(842094169), min_duration:33333333, stall:0], [w:1080, h:720, format:YV12(842094169), min_duration:33333333, stall:0], [w:960, h:720, format:YV12(842094169), min_duration:33333333, stall:0], [w:720, h:720, format:YV12(842094169), min_duration:33333333, stall:0], [w:720, h:480, format:YV12(842094169), min_duration:33333333, stall:0], [w:640, h:480, format:YV12(842094169), min_duration:33333333, stall:0], [w:640, h:360, format:YV12(842094169), min_duration:33333333, stall:0], [w:352, h:288, format:YV12(842094169), min_duration:33333333, stall:0], [w:320, h:240, format:YV12(842094169), min_duration:33333333, stall:0], [w:192, h:144, format:YV12(842094169), min_duration:33333333, stall:0], [w:192, h:108, format:YV12(842094169), min_duration:33333333, stall:0], [w:176, h:144, format:YV12(842094169), min_duration:33333333, stall:0], [w:160, h:96, format:YV12(842094169), min_duration:33333333, stall:0], [w:192, h:108, format:HEIC(1212500294), min_duration:33333333, stall:1310679], [w:160, h:96, format:HEIC(1212500294), min_duration:33333333, stall:970873], [w:2592, h:1944, format:HEIC(1212500294), min_duration:50000000, stall:34714288], [w:2592, h:1458, format:HEIC(1212500294), min_duration:50000000, stall:26035714], [w:2592, h:1168, format:HEIC(1212500294), min_duration:50000000, stall:20857142], [w:2560, h:1920, format:HEIC(1212500294), min_duration:33333333, stall:33862432], [w:2560, h:1440, format:HEIC(1212500294), min_duration:33333333, stall:25396826], [w:2460, h:1080, format:HEIC(1212500294), min_duration:33333333, stall:18303572], [w:2400, h:1080, format:HEIC(1212500294), min_duration:33333333, stall:17857142], [w:1944, h:1944, format:HEIC(1212500294), min_duration:50000000, stall:26035714], [w:1920, h:1440, format:HEIC(1212500294), min_duration:33333333, stall:19047620], [w:1920, h:1088, format:HEIC(1212500294), min_duration:33333333, stall:14391535], [w:1920, h:1080, format:HEIC(1212500294), min_duration:33333333, stall:14285714], [w:1600, h:720, format:HEIC(1212500294), min_duration:33333333, stall:15243902], [w:1560, h:720, format:HEIC(1212500294), min_duration:33333333, stall:14862804], [w:1520, h:720, format:HEIC(1212500294), min_duration:33333333, stall:14481708], [w:1440, h:1088, format:HEIC(1212500294), min_duration:33333333, stall:10793651], [w:1440, h:1080, format:HEIC(1212500294), min_duration:33333333, stall:10714286], [w:1440, h:720, format:HEIC(1212500294), min_duration:33333333, stall:13719511], [w:1280, h:960, format:HEIC(1212500294), min_duration:33333333, stall:16260163], [w:1280, h:720, format:HEIC(1212500294), min_duration:33333333, stall:12195122], [w:1080, h:1080, format:HEIC(1212500294), min_duration:33333333, stall:15434451], [w:1080, h:720, format:HEIC(1212500294), min_duration:33333333, stall:10289634], [w:960, h:720, format:HEIC(1212500294), min_duration:33333333, stall:9146341], [w:720, h:720, format:HEIC(1212500294), min_duration:33333333, stall:12500000], [w:720, h:480, format:HEIC(1212500294), min_duration:33333333, stall:8333333], [w:640, h:480, format:HEIC(1212500294), min_duration:33333333, stall:7407407], [w:640, h:360, format:HEIC(1212500294), min_duration:33333333, stall:5555555], [w:352, h:288, format:HEIC(1212500294), min_duration:33333333, stall:6407767], [w:320, h:240, format:HEIC(1212500294), min_duration:33333333, stall:4854369], [w:192, h:144, format:HEIC(1212500294), min_duration:33333333, stall:1747572], [w:176, h:144, format:HEIC(1212500294), min_duration:33333333, stall:1601941]), HighResolutionOutputs(), Inputs([w:2592, h:1944, format:YUV_420_888(35)]), ValidOutputFormatsForInput([in:YUV_420_888(35), out:YUV_420_888(35), JPEG(256), HEIC(1212500294)]), HighSpeedVideoConfigurations([w:1280, h:720, min_fps:30, max_fps:120], [w:1280, h:720, min_fps:120, max_fps:120]))
+android.sensor.availableTestPatternModes:  [0, 5]
+android.sensor.blackLevelPattern:  BlackLevelPattern([64, 64], [64, 64])
+android.sensor.calibrationTransform1:  ColorSpaceTransform([65536/65536, 0/65536, 0/65536], [0/65536, 65536/65536, 0/65536], [0/65536, 0/65536, 65536/65536])
+android.sensor.calibrationTransform2:  ColorSpaceTransform([65536/65536, 0/65536, 0/65536], [0/65536, 65536/65536, 0/65536], [0/65536, 0/65536, 65536/65536])
+android.sensor.colorTransform1:  ColorSpaceTransform([43699/65536, -10413/65536, -5619/65536], [-37614/65536, 91081/65536, 9373/65536], [-9036/65536, 17377/65536, 39559/65536])
+android.sensor.colorTransform2:  ColorSpaceTransform([100366/65536, -30776/65536, -14094/65536], [-31210/65536, 94721/65536, 439/65536], [-4702/65536, 15645/65536, 15267/65536])
+android.sensor.forwardMatrix1:  ColorSpaceTransform([44115/65536, 12782/65536, 6293/65536], [18100/65536, 53622/65536, -6187/65536], [1419/65536, -15234/65536, 67896/65536])
+android.sensor.forwardMatrix2:  ColorSpaceTransform([37650/65536, 12059/65536, 13481/65536], [12702/65536, 48849/65536, 3984/65536], [-950/65536, -34648/65536, 89680/65536])
+android.sensor.info.activeArraySize:  Rect(0, 0 - 2592, 1944)
+android.sensor.info.colorFilterArrangement:  3
+android.sensor.info.exposureTimeRange:  [100000, 400000000]
+android.sensor.info.maxFrameDuration:  400000000
+android.sensor.info.physicalSize:  3.64x2.73
+android.sensor.info.pixelArraySize:  2592x1944
+android.sensor.info.preCorrectionActiveArraySize:  Rect(0, 0 - 2592, 1944)
+android.sensor.info.sensitivityRange:  [100, 1600]
+android.sensor.info.timestampSource:  1
+android.sensor.info.whiteLevel:  1023
+android.sensor.maxAnalogSensitivity:  160
+android.sensor.orientation:  270
+android.sensor.referenceIlluminant1:  21
+android.sensor.referenceIlluminant2:  17
+android.shading.availableModes:  [0, 1, 2]
+android.statistics.info.availableFaceDetectModes:  [0, 1]
+android.statistics.info.availableHotPixelMapModes:  [false]
+android.statistics.info.availableLensShadingMapModes:  [0, 1]
+android.statistics.info.maxFaceCount:  15
+android.sync.maxLatency:  0
+android.tonemap.availableToneMapModes:  [0, 1, 2]
+android.tonemap.maxCurvePoints:  101
+com.mediatek.facefeature.availableforceface3a:  [0, 1]
+com.mediatek.nrfeature.available3dnrmodes:  [0, 1]
+com.mediatek.hdrfeature.availableHdrModesPhoto:  [0, 1]
+com.mediatek.hdrfeature.availableHdrModesVideo:  [0]
+com.mediatek.hdrfeature.availableMStreamHdrModes:  [0]
+com.mediatek.hdrfeature.availableStaggerHdrModes:  [0]
+com.mediatek.mfnrfeature.availablemfbmodes:  [0]
+com.mediatek.mfnrfeature.availableaismodes:  [0]
+com.mediatek.cshotfeature.availableCShotModes:  [0, 1]
+com.mediatek.streamingfeature.availableRecordStates:  [0, 1]
+com.mediatek.streamingfeature.cropOuterLinesEnable:  [0]
+com.mediatek.multicamfeature.availableMultiCamFeatureSensorManualUpdated:  [983040, 983050, 983046, 983042, 983051, 983058, 917518, 524293, 65559, 65564]
+com.mediatek.control.capture.early.notification.support:  [0, 1]
+com.mediatek.control.capture.availablepostviewmodes:  [0, 1]
+com.mediatek.control.capture.available.zsl.modes:  [0, 1]
+com.mediatek.control.capture.default.zsl.mode:  [0]
+com.mediatek.control.capture.ispMetaSizeForRaw:  [2560, 1920, 30]
+com.mediatek.control.capture.ispMetaSizeForYuv:  [1280, 720, 30]
+com.mediatek.bgservicefeature.availableprereleasemodes:  [0]
+com.mediatek.flashfeature.calibration.available:  [0]
+com.mediatek.flashfeature.customization.available:  [1]
+com.mediatek.smvrfeature.availableSmvrModes:  [1280, 720, 120, 4]
+com.mediatek.trackingaffeature.trackingafAvailableModes:  [0]
+com.mediatek.aovservicefeature.availableAovModes:  [0, 1]
+com.mediatek.aovservicefeature.availablePipelineConfig:  [0, 1]
+com.mediatek.aovservicefeature.availableAovImageSize:  [640, 480, 320, 240]
+
+
+Request keys:
+
+android.blackLevel.lock
+android.colorCorrection.aberrationMode
+android.colorCorrection.gains
+android.colorCorrection.mode
+android.colorCorrection.transform
+android.control.aeAntibandingMode
+android.control.aeExposureCompensation
+android.control.aeLock
+android.control.aeMode
+android.control.aePrecaptureTrigger
+android.control.aeRegions
+android.control.aeTargetFpsRange
+android.control.afMode
+android.control.afTrigger
+android.control.awbLock
+android.control.awbMode
+android.control.awbRegions
+android.control.captureIntent
+android.control.effectMode
+android.control.enableZsl
+android.control.mode
+android.control.postRawSensitivityBoost
+android.control.sceneMode
+android.control.videoStabilizationMode
+android.control.zoomRatio
+android.edge.mode
+android.flash.mode
+android.hotPixel.mode
+android.jpeg.gpsLocation
+android.jpeg.orientation
+android.jpeg.quality
+android.jpeg.thumbnailQuality
+android.jpeg.thumbnailSize
+android.lens.aperture
+android.lens.filterDensity
+android.lens.focalLength
+android.lens.focusDistance
+android.lens.opticalStabilizationMode
+android.noiseReduction.mode
+android.scaler.cropRegion
+android.sensor.exposureTime
+android.sensor.frameDuration
+android.sensor.sensitivity
+android.sensor.testPatternData
+android.sensor.testPatternMode
+android.shading.mode
+android.statistics.faceDetectMode
+android.statistics.hotPixelMapMode
+android.statistics.lensShadingMapMode
+android.tonemap.curve
+android.tonemap.mode
+com.mediatek.facefeature.asdmode
+com.mediatek.facefeature.forceface3a
+com.mediatek.nrfeature.3dnrmode
+com.mediatek.hdrfeature.hdrMode
+com.mediatek.hdrfeature.SessionParamhdrMode
+com.mediatek.hdrfeature.hdrState
+com.mediatek.mfnrfeature.mfbmode
+com.mediatek.mfnrfeature.aismode
+com.mediatek.mfnrfeature.dozipwithbss
+com.mediatek.cshotfeature.capture
+com.mediatek.3afeature.aeIsoSpeed
+com.mediatek.3afeature.aeMeteringMode
+com.mediatek.3afeature.aePlineIndex
+com.mediatek.3afeature.aeCustomPlineMode
+com.mediatek.3afeature.awbValue
+com.mediatek.3afeature.aishutCapture
+com.mediatek.eisfeature.eismode
+com.mediatek.eisfeature.previeweis
+com.mediatek.streamingfeature.recordState
+com.mediatek.streamingfeature.hdr10
+com.mediatek.streamingfeature.pipDevices
+com.mediatek.control.capture.early.notification.trigger
+com.mediatek.control.capture.flipmode
+com.mediatek.control.capture.postviewsize
+com.mediatek.control.capture.zsl.mode
+com.mediatek.control.capture.singleYuvNr
+com.mediatek.control.capture.highQualityYuv
+com.mediatek.control.capture.hintForRawReprocess
+com.mediatek.control.capture.hintForIspTuning
+com.mediatek.control.capture.hintForIspFrameCount
+com.mediatek.control.capture.hintForIspFrameIndex
+com.mediatek.control.capture.hintForIspFrameTuningIndex
+com.mediatek.control.capture.ispMetaEnable
+com.mediatek.control.capture.ispTuningRequest
+com.mediatek.control.capture.packedRaw.enable
+com.mediatek.control.capture.processRaw.enable
+com.mediatek.control.capture.raw.bpp
+com.mediatek.control.capture.singleYuvNr.mode
+com.mediatek.control.capture.inSensorZoom.mode
+com.mediatek.control.capture.hidl.jpegyuvtuning
+com.mediatek.control.capture.raw10.convertfmt
+com.mediatek.bgservicefeature.prerelease
+com.mediatek.bgservicefeature.imagereaderid
+com.mediatek.configure.setting.initrequest
+com.mediatek.configure.setting.proprietaryRequest
+com.mediatek.flashfeature.calibration.enable
+com.mediatek.flashfeature.customizedTorchDuty
+com.mediatek.smvrfeature.smvrMode
+com.mediatek.aovservicefeature.aovMode
+com.mediatek.aovservicefeature.pipelineConfig
+xiaomi.parallel.enabled
+xiaomi.parallel.path
+xiaomi.hdr.enabled
+xiaomi.capabilities.idcgSupported
+xiaomi.mivi.supernight.mode
+xiaomi.mivi.algo.disable
+xiaomi.hdr.hdrDetected
+xiaomi.ai.misd.NonSemanticScene
+xiaomi.hdr.hdrChecker.adrc
+xiaomi.hdr.hdrChecker.enabled
+xiaomi.hdr.hdrChecker
+xiaomi.distortion.ultraWideDistortionLevel
+xiaomi.distortion.distortionLevelApplied
+xiaomi.distortion.distortioFpcData
+xiaomi.multiframe.inputNum
+xiaomi.bokeh.fNumberApplied
+xiaomi.portrait.lighting
+xiaomi.bokeh.triggerFallback
+xiaomi.bokeh.fallback
+xiaomi.ai.segment.enabled
+xiaomi.ai.asd.sceneDetected
+xiaomi.FakeSat.enabled
+xiaomi.ai.asd.asdExifInfo
+xiaomi.faceAnalyzeResult.result
+xiaomi.fd.mifdbeautyparam
+xiaomi.fd.mifdbeautydata
+xiaomi.beauty.beautyMode
+xiaomi.beauty.beautyLevelApplied
+xiaomi.beauty.availableBeautyLevel
+xiaomi.beauty.algoVersion
+xiaomi.beauty.skinColorRatio
+xiaomi.beauty.slimFaceRatio
+xiaomi.beauty.skinSmoothRatio
+xiaomi.beauty.enlargeEyeRatio
+xiaomi.beauty.whitenRatio
+xiaomi.beauty.stereoPerceptionRatio
+xiaomi.beauty.eyeBrowDyeRatio
+xiaomi.beauty.bodySlimCnt
+xiaomi.camera.awb.cct
+xiaomi.snapshot.front.ScreenLighting.enabled
+xiaomi.mfnr.enabled
+xiaomi.hht.enabled
+xiaomi.swmf.enabled
+xiaomi.superResolution.enabled
+xiaomi.superResolution.cropRegion
+xiaomi.superResolution.cropRegionMtk
+xiaomi.sensorSize.size
+xiaomi.flip.enabled
+xiaomi.device.orientation
+xiaomi.MacroMode.enabled
+xiaomi.remosaic.enabled
+xiaomi.video.recordControl
+xiaomi.ai.asd.enabled
+xiaomi.ai.add.enabled
+xiaomi.asd.enabled
+xiaomi.ai.misd.enabled
+xiaomi.ai.misd.MiAlgoAsdVersion
+xiaomi.ai.add.lensDirtyDetected
+xiaomi.ai.asd.sceneApplied
+xiaomi.ai.asd.availableSceneMode
+xiaomi.ai.asd.period
+xiaomi.memory.shrinkMode
+xiaomi.pro.video.movie.enabled
+xiaomi.videofilter.filterApplied
+xiaomi.colorenhancement.enabled
+xiaomi.watermark.typeApplied
+xiaomi.watermark.time
+xiaomi.watermark.custom
+xiaomi.histogram.stats
+xiaomi.mimovie.enabled
+xiaomi.supernight.raw.enabled
+xiaomi.hdr.hdrChecker.status
+xiaomi.pro.video.log.enabled
+xiaomi.pro.video.histogram.stats.enabled
+xiaomi.hdr.hdrMode
+xiaomi.hdr.hdrChecker.MetaData
+xiaomi.quickview.timestamp
+xiaomi.quickview.firstnum.timestamp
+xiaomi.thermal.thermalResult
+xiaomi.thermal.AlgoDisableMask
+xiaomi.ai.misd.SuperNightCaptureExpTime
+xiaomi.anc.superNight.3adata
+xiaomi.anc.superNight.lscdata
+xiaomi.insensorzoom.enabled
+xiaomi.super.night.mode
+xiaomi.super.night.target
+xiaomi.thermal.thermalLevel
+xiaomi.app.module
+xiaomi.supernight.capture.processRaw.enable
+xiaomi.high.iso.exposure
+xiaomi.hdr.hdrFrameReq
+xiaomi.ambilight.mode
+xiaomi.panorama.p2s.enabled
+xiaomi.mivi.supernight.mode
+com.xiaomi.multicamera.InputMetadataBokeh
+com.xiaomi.multicamerainfo.MultiCameraIdRole
+com.xiaomi.statsconfigs.AecInfo
+com.xiaomi.beauty.availableOptions
+com.xiaomi.beauty.optionconfig.supported
+com.xiaomi.camera.supportedfeatures.removeNevus
+com.xiaomi.liveshot.enabled
+com.xiaomi.camera.supportedfeatures.videoBeauty
+com.xiaomi.camera.supportedfeatures.videofilter
+com.xiaomi.dummyluxmeter.value
+com.xiaomi.camera.supportedfeatures.beautyVersion
+com.xiaomi.qcfa.supported
+com.xiaomi.camera.realSquare.supported
+com.xiaomi.camera.supportedfeatures.insensorzoom
+com.xiaomi.mfnr.anchorTimeStamp
+com.xiaomi.camera.supportedfeatures.superVideoFilterVersion
+com.xiaomi.sessionparams.MiStreamUsecase
+com.xiaomi.subdev.runin.enable
+com.xiaomi.subdev.runin.result
+com.xiaomi.sessionparams.MiStreamUsecase
+
+
+Result keys:
+
+android.blackLevel.lock
+android.colorCorrection.aberrationMode
+android.colorCorrection.gains
+android.colorCorrection.mode
+android.colorCorrection.transform
+android.control.aeAntibandingMode
+android.control.aeExposureCompensation
+android.control.aeLock
+android.control.aeMode
+android.control.aePrecaptureTrigger
+android.control.aeRegions
+android.control.aeState
+android.control.aeTargetFpsRange
+android.control.afMode
+android.control.afState
+android.control.afTrigger
+android.control.awbLock
+android.control.awbMode
+android.control.awbRegions
+android.control.awbState
+android.control.captureIntent
+android.control.effectMode
+android.control.enableZsl
+android.control.mode
+android.control.postRawSensitivityBoost
+android.control.sceneMode
+android.control.videoStabilizationMode
+android.control.zoomRatio
+android.edge.mode
+android.flash.mode
+android.flash.state
+android.hotPixel.mode
+android.jpeg.gpsLocation
+android.jpeg.orientation
+android.jpeg.quality
+android.jpeg.thumbnailQuality
+android.jpeg.thumbnailSize
+android.lens.aperture
+android.lens.filterDensity
+android.lens.focalLength
+android.lens.focusDistance
+android.lens.focusRange
+android.lens.opticalStabilizationMode
+android.lens.state
+android.noiseReduction.mode
+android.request.pipelineDepth
+android.scaler.cropRegion
+android.sensor.exposureTime
+android.sensor.frameDuration
+android.sensor.greenSplit
+android.sensor.neutralColorPoint
+android.sensor.noiseProfile
+android.sensor.sensitivity
+android.sensor.testPatternData
+android.sensor.testPatternMode
+android.sensor.timestamp
+android.shading.mode
+android.statistics.faces
+android.statistics.faceDetectMode
+android.statistics.hotPixelMap
+android.statistics.hotPixelMapMode
+android.statistics.lensIntrinsicsSamples
+android.statistics.lensShadingCorrectionMap
+android.statistics.lensShadingMapMode
+android.statistics.oisSamples
+android.statistics.sceneFlicker
+android.tonemap.curve
+android.tonemap.mode
+com.mediatek.facefeature.asdmode
+com.mediatek.facefeature.asdresult
+com.mediatek.facefeature.forceface3a
+com.mediatek.facefeature.additionalresult
+com.mediatek.nrfeature.3dnrmode
+com.mediatek.hdrfeature.hdrDetectionResult
+com.mediatek.hdrfeature.vhdrResult
+com.mediatek.mfnrfeature.mfbmode
+com.mediatek.mfnrfeature.mfbresult
+com.mediatek.mfnrfeature.aismode
+com.mediatek.mfnrfeature.aisresult
+com.mediatek.mfnrfeature.goldenindex
+com.mediatek.3afeature.aeroi
+com.mediatek.3afeature.afroi
+com.mediatek.3afeature.awbroi
+com.mediatek.3afeature.aeAvailableMetering
+com.mediatek.3afeature.aeAverageBrightness
+com.mediatek.3afeature.aeCaptureSelectionShutter
+com.mediatek.3afeature.aeCaptureSelectionISO
+com.mediatek.3afeature.awbAvailableRange
+com.mediatek.3afeature.awbCct
+com.mediatek.3afeature.aeSensorGain
+com.mediatek.3afeature.aeIspGain
+com.mediatek.3afeature.aeLuxIndex
+com.mediatek.3afeature.aishutExistMotion
+com.mediatek.3afeature.aishutExposuretime
+com.mediatek.3afeature.aishutISO
+com.mediatek.streamingfeature.recordState
+com.mediatek.control.capture.next.ready
+com.mediatek.control.capture.zsl.mode
+com.mediatek.control.capture.hintForRawReprocess
+com.mediatek.control.capture.hintForIspTuning
+com.mediatek.control.capture.ispTuningRequest
+com.mediatek.control.capture.ispTuningDataRaw
+com.mediatek.control.capture.ispTuningDataYuv
+com.mediatek.control.capture.singleYuvNr.mode
+com.mediatek.control.capture.inSensorZoom.mode
+com.mediatek.control.capture.raw10.convertfmt
+com.mediatek.bgservicefeature.imagereaderid
+com.mediatek.flashfeature.calibration.result
+com.mediatek.flashfeature.calibration.state
+com.mediatek.flashfeature.customizedResult
+com.mediatek.smvrfeature.smvrResult
+com.mediatek.aovservicefeature.aovMode
+com.mediatek.aovservicefeature.pipelineConfig
+xiaomi.parallel.enabled
+xiaomi.parallel.path
+xiaomi.hdr.enabled
+xiaomi.capabilities.idcgSupported
+xiaomi.mivi.supernight.mode
+xiaomi.mivi.algo.disable
+xiaomi.hdr.hdrDetected
+xiaomi.ai.misd.NonSemanticScene
+xiaomi.hdr.hdrChecker.adrc
+xiaomi.hdr.hdrChecker
+xiaomi.distortion.ultraWideDistortionLevel
+xiaomi.distortion.distortionLevelApplied
+xiaomi.distortion.distortioFpcData
+xiaomi.multiframe.inputNum
+xiaomi.bokeh.fNumberApplied
+xiaomi.portrait.lighting
+xiaomi.bokeh.triggerFallback
+xiaomi.bokeh.fallback
+xiaomi.ai.segment.enabled
+xiaomi.ai.asd.sceneDetected
+xiaomi.FakeSat.enabled
+xiaomi.ai.asd.asdExifInfo
+xiaomi.faceAnalyzeResult.result
+xiaomi.beauty.bodySlimCnt
+xiaomi.camera.awb.colorTemperature
+xiaomi.superResolution.enabled
+xiaomi.superResolution.cropRegion
+xiaomi.superResolution.cropRegionMtk
+xiaomi.superResolution.shift
+xiaomi.sensorSize.size
+xiaomi.flip.enabled
+xiaomi.device.orientation
+xiaomi.remosaic.detected
+xiaomi.ai.asd.enabled
+xiaomi.ai.add.enabled
+xiaomi.asd.enabled
+xiaomi.ai.misd.enabled
+xiaomi.ai.misd.MiAlgoAsdVersion
+xiaomi.ai.add.lensDirtyDetected
+xiaomi.ai.asd.sceneApplied
+xiaomi.ai.asd.availableSceneMode
+xiaomi.platform.ae.info
+xiaomi.ai.asd.period
+xiaomi.pro.video.movie.enabled
+xiaomi.videofilter.filterApplied
+xiaomi.histogram.stats
+xiaomi.mimovie.enabled
+xiaomi.supernight.checker
+xiaomi.smoothTransition.masterCameraId
+xiaomi.hdr.hdrMode
+xiaomi.hdr.hdrChecker.MetaData
+xiaomi.quickview.timestamp
+xiaomi.quickview.firstnum.timestamp
+xiaomi.thermal.thermalResult
+xiaomi.thermal.AlgoDisableMask
+xiaomi.ai.misd.SuperNightCaptureExpTime
+xiaomi.anc.superNight.3adata
+xiaomi.anc.superNight.lscdata
+xiaomi.insensorzoom.enabled
+xiaomi.super.night.mode
+xiaomi.super.night.target
+xiaomi.super.night.exposure
+xiaomi.thermal.thermalLevel
+xiaomi.supernight.capture.processRaw.enable
+xiaomi.high.iso.exposure
+xiaomi.ambilight.mode
+xiaomi.panorama.p2s.enabled
+xiaomi.mivi.supernight.mode
+com.xiaomi.multicamera.InputMetadataBokeh
+com.xiaomi.multicamerainfo.MultiCameraIdRole
+com.xiaomi.sensorbps.gain
+com.xiaomi.statsconfigs.AecInfo
+com.xiaomi.statsconfigs.AecLux
+com.xiaomi.qcfa.supported
+com.xiaomi.camera.supportedfeatures.insensorzoom
+com.xiaomi.mfnr.anchorTimeStamp
+com.xiaomi.subdev.runin.enable
+com.xiaomi.subdev.runin.result

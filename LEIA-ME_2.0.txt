@@ -1,0 +1,18 @@
+AURA — ESTILOS 2.0 | SGCam 8.5 V24
+
+1. Mantenha o preset Natural já testado. Uma cópia idêntica está em XML/Natural.xml.
+2. Extraia os PNGs da pasta LUT para Armazenamento interno/SGCAM/8.5.300/LUT/ (crie LUT se necessário).
+3. Na SGCam procure as opções de LUT no perfil da lente ou em Post Processing (Pós-processamento). Selecione Dramático Quente.png, intensidade 1.0 (100%) se a opção existir. Faça uma foto. Depois selecione Dramático Frio.png e fotografe a mesma cena.
+4. Se a opção não aparecer, tente File Settings / Copy files para importar o PNG. Não altere outros parâmetros; envie um print do menu de perfil se necessário.
+5. O caminho exato, o carregamento no perfil e a aplicação em fotos/preview dependem da build. Para usar em ambas as câmeras, pode ser necessário selecionar a LUT em cada lente.
+6. Para voltar ao resultado anterior, desative a LUT ou reimporte Natural.xml. Preserve os XMLs antigos como backup. Não aplique simultaneamente as versões 1.0 de Dramático/Vívido e as LUTs novas, pois os efeitos podem se acumular.
+
+Os PNGs são tabelas RGB 3D de 64 níveis por canal (512×512, 8×8 blocos GPUImage). Não são fotos nem arquivos XML. São transformações de cor e tom originais, inspiradas em estilos fotográficos, não cópias de filtros Apple. A aplicação efetiva pela SGCam ainda não foi testada. Não garantem preview em tempo real. Não mudam HDR, resolução, nitidez, ruído ou metadados do preset base. Não corrigem desfoque nem recuperam altas luzes já recortadas.
+
+Natural: pequeno realce de cor e contraste; para o resultado Clean original, deixe sem LUT.
+Vívido: cores mais intensas e contraste mais firme.
+Suave: contraste reduzido e cores discretas.
+Dramático: sombras mais fortes e médios tons densos, cores mais contidas.
+Dramático Quente: mesma curva dramática com matiz quente perceptível.
+Dramático Frio: mesma curva dramática com matiz frio perceptível.
+Monocromático: cinza neutro, curva contrastada.

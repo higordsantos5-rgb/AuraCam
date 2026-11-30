@@ -1,0 +1,133 @@
+{
+  "manifesto_original_arquivos_verificados": 33,
+  "zip_integridade": true,
+  "xml_sha256": "c4e809934f0bc972b7ad5e84e2b2a881255e9e1c962162e432fcdb6bd1aac408",
+  "xml_entradas": 1621,
+  "associacoes_perfil_lut": 28,
+  "parametros_video": {
+    "pref_videoFrameRate_key": "60",
+    "pref_videoFrameHeight_key": "1080",
+    "pref_video_fps_key": "FPS_30",
+    "pref_videoFrameWidth_key": "1920",
+    "pref_video_resolution": "RES_1080P"
+  },
+  "lut": [
+    {
+      "estilo": "Natural",
+      "sha256": "c7fa7d08e2dc93fa14b4ed9b7514cde8eee806276a333cacfaaf11ff58467394",
+      "amostras": 262144,
+      "modo": "RGB",
+      "atlas": "512x512",
+      "roundtrip_exato": true,
+      "cinza_max_diferenca": null,
+      "mae_vs_natural": 0.0
+    },
+    {
+      "estilo": "Vívido",
+      "sha256": "dbdebe5ef26f22890b481ea51f26ef10baaf5373a106b22869a9285d47fa7d52",
+      "amostras": 262144,
+      "modo": "RGB",
+      "atlas": "512x512",
+      "roundtrip_exato": true,
+      "cinza_max_diferenca": null,
+      "mae_vs_natural": 8.778
+    },
+    {
+      "estilo": "Suave",
+      "sha256": "0c14591cf7dc5361b08ee675aeea5f07d68405b01795313d95e4635f02788b90",
+      "amostras": 262144,
+      "modo": "RGB",
+      "atlas": "512x512",
+      "roundtrip_exato": true,
+      "cinza_max_diferenca": null,
+      "mae_vs_natural": 11.986
+    },
+    {
+      "estilo": "Dramático",
+      "sha256": "446396ab0cf6b753b5e88863f0b8f18131f6636cf03a02e46403683cb2326428",
+      "amostras": 262144,
+      "modo": "RGB",
+      "atlas": "512x512",
+      "roundtrip_exato": true,
+      "cinza_max_diferenca": null,
+      "mae_vs_natural": 16.447
+    },
+    {
+      "estilo": "Dramático Quente",
+      "sha256": "f5a8b3fb60221831c6122120f67c5bf77047dd5fbf99950941187b3a101871d9",
+      "amostras": 262144,
+      "modo": "RGB",
+      "atlas": "512x512",
+      "roundtrip_exato": true,
+      "cinza_max_diferenca": null,
+      "mae_vs_natural": 24.039
+    },
+    {
+      "estilo": "Dramático Frio",
+      "sha256": "e165e23ab82fd813517263e74bb7d945066af773150e2c764953c0acead97068",
+      "amostras": 262144,
+      "modo": "RGB",
+      "atlas": "512x512",
+      "roundtrip_exato": true,
+      "cinza_max_diferenca": null,
+      "mae_vs_natural": 22.371
+    },
+    {
+      "estilo": "Monocromático",
+      "sha256": "ff73e21368d538ba5829eac3cc9dd4be507bc11d9445be23460c613ded51acfd",
+      "amostras": 262144,
+      "modo": "RGB",
+      "atlas": "512x512",
+      "roundtrip_exato": true,
+      "cinza_max_diferenca": 0,
+      "mae_vs_natural": 57.048
+    }
+  ],
+  "test_vectors": {
+    "nodes": 7000,
+    "trilinear": 826,
+    "convention": "atlas origem superior, x=64*(b mod 8)+r; y=64*floor(b/8)+g; sem conversao de espaco de cor, hipotese a testar no renderer",
+    "limite": "roundtrip verifica indexacao interna, nao renderer SGCam/Photon nem paridade fotografica"
+  },
+  "lab": [
+    {
+      "arquivo": "aura-2b640bd5-38d5-4fb7-a748-7e26f76d7c31.zip",
+      "hashes_internos_ok": true,
+      "runs": 7,
+      "frames": 6,
+      "estados": {
+        "CANCELADO": 1,
+        "CONCLUIDO": 6
+      },
+      "formatos_frames": {
+        "RAW": 6
+      },
+      "amostras_incluidas": 0,
+      "iso_check": {
+        "not_recorded": 6
+      }
+    },
+    {
+      "arquivo": "aura-9eebd3e8-5966-4c73-9fc6-e949c798f8bb.zip",
+      "hashes_internos_ok": true,
+      "runs": 226,
+      "frames": 486,
+      "estados": {
+        "CONCLUIDO": 214,
+        "PARCIAL": 8,
+        "CANCELADO": 3,
+        "FALHOU": 1
+      },
+      "formatos_frames": {
+        "RAW": 279,
+        "YUV": 12,
+        "JPEG": 195
+      },
+      "amostras_incluidas": 0,
+      "iso_check": {
+        "dentro_da_faixa_declarada": 444,
+        "fora_da_faixa_declarada": 42
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# Aura — pacote de avanço v0.5.0
+Ponto de entrada para novo chat ou Codex. Contém a especificação original intacta (texto), adendo investigativo, propostas de experimentação, prompt S0 e protocolo físico. Não é aplicativo/APK nem autorização de desenvolvimento definitivo. Não foi realizado checkout completo nem compilação neste ambiente. Não é necessário instalar nada agora.
+
+Ordem: `AURA_CAMERA_ESPECIFICACAO_MESTRA.md` → `Aura_Deep_Technical_Discovery_v0.4.0.md` → `01_DISCOVERY_COMPLEMENTAR.md` → `02_SPEC_SPIKE.md` → `03_PROMPT_CODEX.md` → `04_TESTE_REDMI.md`. Verifique `MANIFESTO_SHA256.txt`. A especificação original menciona anexos históricos ausentes aqui: guarde o ZIP mestre v0.3.0 integral separadamente. Este recorte não contém fotos de pessoas, APKs proprietários ou exportações Lab brutas; preserva os sete PNGs, XML e relatório Camera2. `evidencias/validacao_offline.json` agrega resultados reais; CSVs de vetores e PNGs diagnósticos são fixtures sintéticas, não dados de câmera. O XML é referência privada de configuração, não API nem licença de motor.
+
+Para iniciar: descompacte em workspace privado do Codex que possa acessar fontes públicas e cole o prompt S0 de `03_PROMPT_CODEX.md`. Retorne os relatórios ao arquiteto para revisão. Não envie o ZIP integral histórico a serviço público. Não execute S1/S2 antes de autorização e auditoria. O usuário somente participa na hora de instalar APK verificado e comparar capturas; não precisa escolher stack técnica.
+
+FSDI: Etapa 2 pesquisa; pré-validação RETURN_TO_DISCOVERY; PPD 16 fechadas, 4 provisórias, 7 bloqueadas; gate de produto bloqueado. Preservar SGCam e baseline. Nenhuma implementação do aplicativo nesta entrega.
